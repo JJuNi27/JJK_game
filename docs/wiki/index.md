@@ -1,0 +1,22 @@
+# JJK_game Wiki
+
+시부야 공통 전투 MVP와 흑섬 VFX 중심의 문서 지도.
+
+## 세션 복원
+
+- 일반 ChatGPT는 [Bootstrap](../NEW_CHAT_BOOTSTRAP.md)으로 목표·개발 흐름·협업·현재 작업을 읽은 뒤 이 지도를 이용한다.
+- Codex는 로컬 Git과 [AGENTS](../../AGENTS.md)를 확인하고 [현재 상태](../active/CURRENT_TASK.md#현재-상태)로 이동한다. 승인·체크포인트는 관련 구간이 필요할 때 연다. [잠금 기록](../locked/USER_VERIFIED_SETTINGS.md) · [체크포인트와 이전 인수인계](../CURRENT_HANDOFF.md)
+
+## 주제
+
+| 페이지 | 역할 |
+| --- | --- |
+| [프로젝트 방향](project-overview.md) · [공통 전투](combat-overview.md) | 현재 MVP, 장기 목표, 데이터와 전투 이벤트의 소유권 |
+| [흑섬 현황](vfx/black-flash.md) · [흑섬 연구 이력](vfx/black-flash-history.md) · [비주얼 방향](vfx/visual-direction.md) | REV1, 보호된 R&D, 실패와 후보 계보, 표현 의도 |
+| [결정 인덱스](decisions/index.md) · [외부 VFX 기술](research/external-vfx-technology.md) | 승인 범위의 원본과 NovaShader 등 외부 연구의 도입 상태 |
+| [협업](workflows/collaboration.md) · [세션 연속성](workflows/session-continuity.md) | 역할, Resume, Handoff, Ingest, Lint, Context Pack과 호출 예시 |
+| [지식 규칙](schema.md) · [변경 이력](log.md) | 상태·출처·갱신 기준과 주요 변경 |
+
+각 주제에서 필요한 원본 구간만 확인한다. 로컬 미커밋 자료와 `unity/Logs/`, `_local_refs/`는 사용자가 필요한 부분을 [Context Pack](workflows/session-continuity.md#읽기-전용-context-pack)으로 제공할 수 있다. [새 세션 평가 절차](evaluation/questions.md)는 시험할 때 사용한다.
+
+일부 흑섬 설계·QA 원본 링크는 로컬 전용이다. 원격에서 근거가 더 필요하면 [체크포인트의 local-only 목록](log.md#체크포인트에서-제외한-로컬-원본)의 해당 경로를 요청한다.

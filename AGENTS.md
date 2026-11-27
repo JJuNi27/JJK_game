@@ -27,6 +27,9 @@
 오래된 문서와 최신 handoff가 충돌하면 최신 handoff / current task / locked settings가 우선한다.
 단, GitHub 기록은 로컬 미커밋 작업을 포함하지 않는다. 작업 시작 시 현재 브랜치와 실제 로컬 상태를 확인하고, 서로 다른 시점의 문서를 혼동하지 않는다.
 
+세션을 복원할 때는 [Wiki 인덱스](docs/wiki/index.md)에서 관련 주제와 원본 구간을 찾는다. Wiki는 탐색용이며 현재 로컬 상태, 명시적 사용자 승인, 원본 검증 기록을 대조한다. 중요한 결정과 피드백의 반영 및 인계 방법은 [세션 연속성](docs/wiki/workflows/session-continuity.md)을 따른다.
+작업에서 중요한 상태·결정·실패 원인이 새로 확인되면 권한 범위 내에서 해당 상태 구간이나 주제 Wiki만 갱신한다. 채팅 이동 시 일반 ChatGPT에는 [Bootstrap](docs/NEW_CHAT_BOOTSTRAP.md)과 필요한 자료만 전달한다.
+
 ## 게임 방향
 읽기: `docs/design/GAME_VISION.md`, `docs/design/SHIBUYA_COMBAT_REBOOT.md`
 

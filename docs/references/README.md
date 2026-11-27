@@ -41,6 +41,10 @@ Git에 공유해야 하는 reference가 생기면 그때 명시적으로 결정�
 5. Codex가 구현 전에 해당 reference 직접 확인
 6. 관련 없는 전경 피사체를 복제하지 않고 시각 언어만 참고
 
+## 팬텀 퍼레이드 공개 개발 기술 (2026-11-27)
+
+[팬텀 퍼레이드 공개 기술 참고](PHANTOM_PARADE_TECH_RESEARCH.md)에 Sumzap의 영역전개·Timeline·렌더링·데이터 제작 사례, NovaShader와 공개 소재의 출처, 향후 검증 계획을 등록했다. NovaShader는 도입 미승인 및 프로젝트 호환성 미검증 상태다.
+
 ## PASS4H — 공통 흑섬 로컬 영상 (2026-11-01)
 
 PASS4H.0 구현 단계에서 저장소 공통 `.gitignore`에 `_local_refs/`를 추가했다. 아래 최초 분석 당시의 로컬 exclude 설명은 당시 상태 기록이며, 현재는 공유 규칙도 존재한다. 영상 원본은 계속 로컬 전용이고 Git/Unity Assets에 넣지 않는다. 구현·검증은 `../SHIBUYA_PASS4H0_REVIEW.md`를 따른다.

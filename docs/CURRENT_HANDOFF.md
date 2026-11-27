@@ -1,5 +1,7 @@
 # JJK_game — Current Project Handoff
 
+현재 재개 지점과 다음 후보는 [CURRENT_TASK의 현재 상태](active/CURRENT_TASK.md#현재-상태)에서 관리한다. [Wiki 인덱스](wiki/index.md)에서 관련 주제와 원본을 찾는다. 아래 섹션의 날짜·검증·다음 단계는 각 체크포인트 당시의 기록이다.
+
 ## PASS4H WIP 체크포인트 보존 범위 (2026-11-02)
 
 **시각적 최종 승인 아님. 실제 전투는 REV1 유지.** A/B/C, BASE/T/S/TS 및 새 L2/L3는 독립 QA 시제품이며 실제 전투를 대체하지 않았다. 새 L2/L3의 기술 검증은 단일3 PASS/0 FAIL/0 SKIP이고 시각 품질은 USER VERIFIED가 아니다.
