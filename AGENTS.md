@@ -15,6 +15,17 @@
 - 주관적인 시각 품질을 절대 `USER VERIFIED`라고 표현하지 않는다. Unity Play Mode의 최종 시각 승인은 사용자만 할 수 있다.
 - REMOTE / LOCAL / CODEX VALIDATED / USER VERIFIED를 명확히 구분한다.
 
+## 구현 크기 원칙
+2026-12-02 사용자 요청. [Ponytail](https://github.com/DietrichGebert/ponytail)(MIT)에서 선별했고 플러그인·Skill은 설치하지 않았다.
+- 요구사항을 **완전히** 만족하는 가장 단순한 방법을 택한다. 요청한 범위는 호출부·테스트·설정까지 끝낸다.
+- 새로 쓰기 전에 기존 함수·클래스·컴포넌트·검수 도구를 `rg`로 찾아 재사용한다.
+- 요청하지 않은 기능·패키지·추상화·래퍼·새 시스템·대규모 리팩터링을 추가하지 않는다.
+- 버그는 호출처를 확인하고 공통 원인을 한 곳에서 고친다.
+- 기존 코드·문서를 고치는 것이 우선이며 비슷한 도구와 문서를 반복해서 만들지 않는다.
+- 완료 보고는 확인한 것, 생략하거나 확인하지 못한 것, 남은 위험을 구분한다.
+
+이 원칙은 다음보다 우선하지 않는다: 조절용 Data Asset, 한국어 Inspector, 공통 전투 확장성과 다중 캐릭터, VFX 레이어별 설정, 승인 후보 보존과 신규 후보 격리, 예외 처리·보안, 실제 GPU 렌더링과 기술 검증, USER VERIFIED 절차, 실패 기록 보존. 코드가 짧다고 더 좋은 것은 아니며, VFX 미감을 위한 실험은 과잉 개발로 보지 않는다.
+
 ## 문서 우선순위
 현재 상태 복구 시 다음 순서로 읽는다.
 
@@ -42,6 +53,8 @@
 
 ## VFX 품질 방향
 읽기: `docs/design/VFX_DIRECTION.md`
+
+레퍼런스 움직임 분석, VFX 제작·개선 및 검수에는 `jjk-vfx-craft`와 [공용 제작 절차](docs/wiki/vfx/craft-workflow.md)를 사용한다.
 
 핵심:
 - 원작 정체성 + Strikeborn급 이상의 연출 밀도/타격감
@@ -119,6 +132,10 @@ Gameplay Capture Radius / Visual Barrier Radius(or Diameter) / Domain Interior S
 ## Unity 검증 전에
 읽기: `docs/workflows/UNITY_VALIDATION.md`
 
+- Unity는 PowerShell·CLI를 먼저 사용한다. Batch Mode, 기존 Editor API·자동화, QA·캡처 도구, 저장된 증거 순으로 활용한다. [협업 Wiki](docs/wiki/workflows/collaboration.md#unity-작업과-pc-사용)
+- Unity 실행은 허용한다. 불필요한 창 활성화와 화면 포커스 전환을 피한다. VFX 렌더링·캡처에는 그래픽 장치를 유지한다.
+- 마우스·키보드를 점유하는 Computer Use는 위 경로로 해결할 수 없고 사용자가 명시적으로 사전 승인한 경우에만 사용한다.
+
 자동 테스트 / static validation은 사용자 Play Mode 시각 검증을 대체하지 않는다.
 
 ## 현재 작업
@@ -150,3 +167,11 @@ CURRENT_TASK에서 특정 레퍼런스를 지정했다면:
 - dirty tree에서 `git add .`
 
 구조 checkpoint가 필요할 때는 selective staging 후 `git diff --cached --name-status`를 검토한다.
+
+## AI 임시 작업 파일
+2026-11-29 사용자 지침. 모든 AI 협업자에게 적용한다. [협업 Wiki](docs/wiki/workflows/collaboration.md#임시-작업-파일과-디스크)
+- C 드라이브에 대용량 임시 파일이나 임시 Unity 프로젝트를 만들지 않는다.
+- Claude의 대용량 임시 파일은 Git에서 제외되는 `D:\JJK_game\_local_refs\claude\` 아래 필요한 폴더에만 둔다: `scratch/`(임시 작업·테스트 사본), `analysis/`(임시 분석), `captures/`(임시 렌더·캡처).
+- 정식 QA 결과와 문서는 기존 위치(`unity/Logs/`, `docs/`)를 유지한다. Unity `Assets` 안에는 임시 프로젝트를 만들지 않는다.
+- Unity 프로젝트 전체 복제(검증용 사본 포함)는 사전 승인을 받는다. 불필요한 중복 파일을 만들지 않는다.
+- 작업 완료 시 남은 임시 파일의 경로와 용량을 보고한다. 사용자 승인 없이 삭제하지 않는다.

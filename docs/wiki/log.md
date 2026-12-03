@@ -1,8 +1,78 @@
 # Wiki 변경 이력
 
-## GitHub 체크포인트 범위
+## 2026-12-04 · V9 Timing 직접 검수와 후속 방향
+
+기술 검증 통과와 사용자 시각 검수 불합격을 기록했다. 기존 V9 대비 타격감·타이밍 개선을 체감하기 어려웠고 V9의 검붉은 파열 표현도 다시 아쉬웠다는 사용자 피드백을 보존했다. 다음은 Claude Code가 `jjk-vfx-craft`를 활용하는 독립 재분석과 구현이다. 사용자가 문서·에이전트 설정 64개 체크포인트를 승인했다. [직접 검수 원문](../SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#2026-12-04-사용자-직접-검수) · [현재 작업](../active/CURRENT_TASK.md#현재-상태) · [저장 범위](../handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md)
+
+## 2026-12-03 · Knowledge System V2
+
+LOCAL_ONLY. [CURRENT_TASK](../active/CURRENT_TASK.md#현재-상태)에서 V9 외형에 대한 사용자 평가, Timing 기술 검증과 미승인 범위, 역사적 후보를 구분했다. 흰 심 표본의 기존 해석 차이와 Chain 재검사 이력을 함께 기록했다. [제작 Wiki](vfx/craft-workflow.md)를 두 `jjk-vfx-craft` 진입점과 연결하고, Claude Code에 공용 세션 절차 네 개의 진입점을 마련했다.
+
+[출처와 Timing 활용 감사](research/external-vfx-technology.md#timing-qa에서-확인한-적용), [Graphify 해시 대조](workflows/session-continuity.md#graphify-코드-지도), [GitHub 체크포인트 제안](../handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md), [V2 복원 평가](evaluation/questions.md)를 남겼다. 독립 새 채팅 복원 점수, 토큰 절감, 제작 효용은 미검증이다.
+
+## 2026-12-03 · V9 외형 피드백과 Timing QA
+
+당시 V9 외형에 대한 긍정 평가, 원본 레퍼런스별 자세·풍압·잔류 시간, 실제 시부야 자세를 이용한 독립 검수, 외부 Motion Spec 시험을 기록했다. 당시 Timing 사용자 시각 검수는 대기 상태였다. [작업 기록](../SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## GitHub V1 체크포인트 범위
 
 Wiki와 Bootstrap, 작업 현황 안내, 네 가지 세션 Skill, 공개 기술 참고 문서를 저장한다. 문서의 과거 Git 상태와 검수 결과는 당시 관측이다.
+
+## 2026-12-03 · CLAUDE-V9 타격 일체감·파열 밀도
+
+LOCAL_ONLY. 다음을 기록했다.
+- ChatGPT의 V8 평가(가설)와 Claude의 동의·반박
+- 주팬퍼·로블록스·애니 연속 프레임의 파열과 풍압 관계
+- 파열 밀도, 색 분리, 이어진 풍압 설계와 실패 8건
+
+기술 14 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V9_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CLAUDE-V8 먹물 파열 + 전체 타격 합성
+
+LOCAL_ONLY. Codex 사용량 한도로 Claude가 담당했다(원래 이름 CODEX-V8). 다음을 기록했다.
+- 사용자의 CODEX-V7·CLAUDE-V7 비교 피드백
+- CODEX-V7 보조 효과가 약했던 실제 값
+- 가져온 요소와 제외한 요소
+- 적색 세계·접촉광·속도선·풍압 호·해제 섬광·먹물 방울·덩어리 설계
+- 9건의 실패와 수정
+
+기술 13 PASS / 0 FAIL, 보존 변경 0, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V8_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CLAUDE-V7 구형 응축 파지직
+
+LOCAL_ONLY. V6 피드백에 대한 Claude의 독립 분석과 구현(CODEX-V7과 별개)이다. 흰 방전 출처, 색감의 원인, 직선 정체성의 한계, 구형 응축·먹물 덩어리·검붉은 이중톤을 기록했다. 기술 22 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V7_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CODEX-V7 입체 파열 재구성
+
+LOCAL_ONLY. CLAUDE-V6 사용자 피드백 원문, Manji Kick·Divergent Fist·팬텀 퍼레이드·애니메이션의 연속 프레임, 흰 심 발생 경로와 독립 비교, 입체 파열·잔흔 제작 및 사용자 검수 대기 상태를 기록했다. GPU 검증 11 PASS, PASS4H 회귀 21 PASS. [보고서](../SHIBUYA_BLACK_FLASH_CODEX_V7_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CLAUDE-V6 먹물 검정·가는 파열·먹물 질감
+
+LOCAL_ONLY. V5 사용자 피드백(옅은 검정, 두꺼운 뿌리, 정점 번개·마무리 먹물)과 새 애니메이션 레퍼런스에 따라 V6를 추가했다. 주력 질감 메모와 외부 기술 적용 범위도 기록했다. 기술 24 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V6_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CLAUDE-V5 공간 절개 다발과 다시 그리기
+
+LOCAL_ONLY. V4에 대한 사용자 피드백(과함, 성장형)과 레퍼런스 재분석(D안 승인)에 따라 V3 기반 V5를 추가했다. 기존 판단 정정도 기록했다. 기술 19 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V5_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · CLAUDE-V4 파열 시간축 변형
+
+LOCAL_ONLY. 사용자 피드백(파열 개체가 살아 있는 것처럼 변형)에 따라 V4를 독립 후보로 추가했다. 기술 17 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V4_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-02 · AI 개발 효율 V1
+
+LOCAL_ONLY. 구현 크기 원칙(Ponytail 선별), `CLAUDE.md`의 `@AGENTS.md` 연동, 읽기 전용 Haiku 서브에이전트 `jjk-explorer`, Advisor 선택 사용 안내, Graphify 공동 사용과 오래됨 상태 기록. 게임 코드·QA·흑섬 상태는 바꾸지 않았다. [도구와 상태](workflows/collaboration.md#ai-개발-효율-도구)
+
+## 2026-11-29 · CLAUDE-V3 정점 강도 개선
+
+LOCAL_ONLY. V2에 대한 사용자 긍정 피드백과 다중 레퍼런스 분석(B안 승인)에 따라 V3를 독립 후보로 추가했다. 적색 정점 유지, 정점 세트 연속 교체, 번개망·정점 잔류 점, 방사 블러·방향성 풍압, 카메라 피드백 비교, 단계별 캡처. 기술 16 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V3_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-11-29 · CLAUDE-V2 Full Composite
+
+LOCAL_ONLY. Full Composite V1에 대한 "전체적으로 심심하다"는 사용자 피드백 뒤, Claude가 L0–L7 전체를 새로 설계했다. 같은 조건에서 A(CLAUDE-V1)·B(Codex Full V1)·C(V2)를 비교할 수 있다. 기술 12 PASS / 0 FAIL, 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V2_FULL_COMPOSITE_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-11-29 · Full Composite V1
+
+LOCAL_ONLY. Codex의 연속 모션과 Claude의 굵은 실루엣·화면 충격을 바탕으로 독립 L0–L7 합성을 추가했다. 사용자 방향 피드백을 기록했고, 새 후보는 기술 9 PASS 및 시각 검수 대기다. [비교 QA](../SHIBUYA_BLACK_FLASH_FULL_COMPOSITE_V1_REVIEW.md) · [표현 의도](vfx/visual-direction.md#2026-11-29-후보-피드백) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
 
 ### 체크포인트에서 제외한 로컬 원본
 
@@ -19,6 +89,37 @@ Wiki와 Bootstrap, 작업 현황 안내, 네 가지 세션 Skill, 공개 기술 
 - `docs/SHIBUYA_BLACK_FLASH_L7_MOTION_FORENSICS.md`
 - `docs/SHIBUYA_BLACK_FLASH_L7_CRACKLING_REWORK_REVIEW.md`
 - `docs/SHIBUYA_BLACK_FLASH_L7_COHESION_CORE_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V1_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V2_FULL_COMPOSITE_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V3_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V4_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V5_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V6_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V7_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V8_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V9_REVIEW.md`
+
+## 2026-11-29 · AI 임시 작업 파일 원칙
+
+사용자 지침으로 대용량 임시 파일과 임시 Unity 프로젝트의 C 드라이브 생성 금지, Claude 임시 경로 `D:\JJK_game\_local_refs\claude\`(Git 제외), 프로젝트 전체 복제의 사전 승인, 완료 후 경로·용량 보고, 승인 없는 삭제 금지를 공통 원칙으로 정했다. [협업 방식](workflows/collaboration.md#임시-작업-파일과-디스크) · [AGENTS](../../AGENTS.md#ai-임시-작업-파일)
+
+## 2026-11-29 · 흑섬 CLAUDE-V1 독립 후보
+
+- LOCAL_ONLY. Claude가 팬텀 퍼레이드의 이타도리·나나미·고죠·마히토와 로블록스 흑섬 8개 구간을 연속 프레임으로 다시 분석했다. 기존 C/F와 비교할 독립 L7 후보 CLAUDE-V1과 분리 L0 토글을 새 Editor 폴더·메뉴로 추가했다. 기술 11 PASS / 0 FAIL, 사용자 시각 검수 대기. 기존 A–F·G·P-CT·REV1·잠금값은 해시 대조로 불변이다. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V1_REVIEW.md) · [흑섬 현황](vfx/black-flash.md) · [연구 이력](vfx/black-flash-history.md#실패와-교훈)
+- 사용자 Editor가 같은 프로젝트를 열고 있으면 스크래치 사본에서 배치 컴파일·렌더한 뒤 검증된 파일만 새 폴더로 옮겼다. [Unity 검증 절차](../workflows/UNITY_VALIDATION.md#editor가-열려-있을-때)
+
+## 2026-11-28 · PASS4H L7 모션·합성 프리뷰 및 Unity 협업 원칙
+
+- LOCAL_ONLY. MOTION-REFINED 및 L1 접촉광·L5 연무 프리뷰를 추가했다. 변경 영역 6 PASS, 보조 효과 최종 조정 3 PASS. 사용자 시각 검수 대기. [QA 원본](../SHIBUYA_BLACK_FLASH_L7_MOTION_REFINEMENT_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+- 사용자 지침에 따라 Unity 작업의 명령어 우선순위와 Computer Use의 명시적 사전 승인 요건을 기록했다. [협업 방식](workflows/collaboration.md#unity-작업과-pc-사용) · [AGENTS](../../AGENTS.md#unity-검증-전에)
+
+## 2026-11-28 · VFX 움직임 레퍼런스 분석
+
+[기술 조사 원본](../references/PHANTOM_PARADE_TECH_RESEARCH.md#vfx-레퍼런스-움직임-분석과-공개-skill)에 공개 Skill 출처와 동일 흑섬 구간의 프레임 대조를 추가했다. [VFX 방향](../design/VFX_DIRECTION.md#움직임-레퍼런스-분석-후보)에 표식이 유지되는 움직임과 다른 윤곽의 출현을 구분하는 선택적 작업 원칙을 연결했다. 이번 지식 갱신과 원본 영상·QA는 로컬 범위다. 원속도 직접 감상, Unity 구현 검증과 시각 승인 변경은 없었다.
+
+## 2026-11-28 · 팬텀 퍼레이드 기술 적용성 재검토
+
+[게임 비전](../design/GAME_VISION.md)에 사용자가 강조한 술식·전투 참고 우선순위와 신규 제안 결정 원칙을 반영했다. [흑섬 현황](vfx/black-flash.md)에 전체 품질에 대한 사용자 피드백과 후속 비교 경로를 추가했다. [기술 원본](../references/PHANTOM_PARADE_TECH_RESEARCH.md#2026-11-28-적용성-재검토)은 NovaShader 태그 소스, 현재 Unity 코드, 로컬 QA 캡처를 대조한다. [캐릭터 조사](../PHANTOM_PARADE_REFERENCE.md)의 새 게임플레이 아이디어는 `PROPOSAL`이다. 런타임 도입, 새 Unity 검증, 승인값 변경은 수행하지 않았다. 이 기록과 이번 분석은 로컬 문서 변경이다.
 
 ## 2026-11-28 · V1 운영 구조 확립
 

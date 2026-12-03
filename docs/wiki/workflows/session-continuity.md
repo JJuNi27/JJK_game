@@ -1,10 +1,10 @@
 # 세션 연속성
 
-2026-11-28 KST · V1 · 일반 ChatGPT 복원과 로컬 Codex의 지식 관리 절차.
+2026-12-03 KST · V2 · 같은 PC의 Codex·Claude Code와 일반 ChatGPT가 공유하는 지식 관리 절차.
 
 ## 호출
 
-Codex CLI/IDE에서 프로젝트가 열려 있으면 `/skills` 또는 `$`로 Skill을 선택한다. 프로젝트 파일은 `.agents/skills/<name>/SKILL.md`에 있다. 목록에 안 나오면 새 세션에서 확인하거나 아래 자연어 대체 경로를 사용한다. 일반 ChatGPT는 [Bootstrap](../../NEW_CHAT_BOOTSTRAP.md)을 사용한다. [Codex 공식 Skill 문서](https://learn.chatgpt.com/docs/build-skills) · [Skill 제작 문서](https://developers.openai.com/plugins/build/skills)
+Codex는 저장소의 `.agents/skills/<name>/SKILL.md`를 발견한다. CLI·IDE에서 `/skills` 또는 `$`로 선택한다. Claude Code는 `.claude/skills/<name>/SKILL.md`를 발견하며 `/<name>`으로 호출한다. Claude의 세션 Skill 네 개는 동일한 공용 절차를 읽는 짧은 진입점이다. 두 `jjk-vfx-craft` 진입점은 [제작 Wiki](../vfx/craft-workflow.md)를 공유한다. [Codex 공식 Skill 문서](https://learn.chatgpt.com/docs/build-skills) · [Claude Code 공식 Skill 문서](https://code.claude.com/docs/en/skills)
 
 | 상황 | 복사용 Codex 입력 |
 | --- | --- |
@@ -13,8 +13,15 @@ Codex CLI/IDE에서 프로젝트가 열려 있으면 `/skills` 또는 `$`로 Ski
 | 사용자 피드백 | `$jjk-wiki-ingest 아래 사용자 원문과 승인 범위를 Wiki에 반영해줘.` |
 | 새 외부 기술 | `$jjk-wiki-ingest 아래 공식 링크를 확인하고 버전·라이선스·도입 상태를 등록해줘.` |
 | 문서 점검 | `$jjk-wiki-lint 현재 Wiki를 읽기 전용으로 점검해줘.` |
+| 전투 VFX 제작·분석 | `$jjk-vfx-craft 이 영상의 타격과 후속 효과를 시간축에서 분석해줘.` |
 
-목록이 제공되지 않는 Codex에는 `AGENTS.md와 docs/wiki/workflows/session-continuity.md를 읽고, 아래의 [Resume / Handoff / Ingest / Lint 중 하나] 절차를 실행해줘.`라고 입력한다.
+Skill 목록이 제공되지 않으면 `AGENTS.md와 docs/wiki/workflows/session-continuity.md의 Resume 절차를 읽고 현재 로컬 작업을 복원해줘.`처럼 자료와 절차를 직접 지정한다. VFX에는 `docs/wiki/vfx/craft-workflow.md`를 지정한다.
+
+| 전환 상황 | 우선 행동 |
+| --- | --- |
+| 같은 PC에서 Codex ↔ Claude Code | 동일 저장소에서 Resume으로 현재 Git·로컬 작업·승인 원본을 비교한다. 진행 중인 작업은 겹치는 파일·프로세스를 읽기 전용으로 점검한다. |
+| 일반 ChatGPT 새 채팅 | [Bootstrap](../../NEW_CHAT_BOOTSTRAP.md)으로 GitHub의 실제 작업 브랜치·커밋을 찾고 Wiki를 확인한다. 로컬이 더 최신이면 필요한 지식만 [Context Pack](#읽기-전용-context-pack)으로 받는다. |
+| 종료·채팅 이동·컨텍스트 압축 | 아직 문서에 들어가지 않은 사용자 결정과 실패·남은 작업을 먼저 확인한다. 필요할 때 Knowledge Delta와 Handoff를 작성한다. 새 맥락에서 중요한 최신 지시·원본과 현재 작업을 대조하고 이어간다. |
 
 ## Resume
 
@@ -36,7 +43,7 @@ Git 루트·현재 브랜치·HEAD·upstream·working tree를 먼저 확인한�
 | 방향 전환 | 합의된 현재 상태를 교체하고, 장기적 이유만 관련 Wiki에 기록한다. |
 | 종료·이동 | 반영되지 않은 중요한 지식을 확인하고 Handoff를 사용한다. 이미 기록한 내용은 경로로 전달한다. |
 
-위 규칙은 Codex가 작업 맥락을 알고 저장소 편집 권한이 있을 때 적용한다. 일반 ChatGPT에서만 오간 피드백·합의는 사용자가 Knowledge Delta나 Codex 작업 지시로 전달한다. Codex는 접근할 수 있는 로그와 원본을 대조할 수 있다. 이 절차에는 자동 실행이나 일반 ChatGPT 대화의 자동 저장이 없다.
+위 규칙은 로컬 에이전트가 작업 맥락을 알고 저장소 편집 권한이 있을 때 적용한다. 일반 ChatGPT에서만 오간 중요한 피드백·합의가 생기면 그 대화에서 Knowledge Delta를 만들어 원문·날짜와 함께 보관하고, 다음 로컬 작업에서 Ingest로 전달한다. 로컬 에이전트는 접근 가능한 원본과 대조한 뒤 저장한다. 자동 저장·복원은 보장되지 않는다.
 
 ### Knowledge Delta
 
@@ -55,7 +62,7 @@ Codex에서 일반 ChatGPT로 돌아갈 때는 Handoff의 핵심 결과, 증거 
 
 ## Lint
 
-저장소 루트에서 `python docs/wiki/check_wiki.py`를 실행한다. `--self-test`는 메모리 안의 임시 입력으로 깨진 경로, 잘못된 UTF-8, Skill 구조, 오래된 브랜치 표기를 점검한다. 기본 검사는 파일·상대 경로·마크다운 앵커·합의된 Skill front matter 형식을 검사한다.
+저장소 루트에서 `python docs/wiki/check_wiki.py`를 실행한다. `--self-test`는 메모리 안의 임시 입력으로 깨진 경로, 잘못된 UTF-8, Skill 구조, 오래된 브랜치 표기를 점검한다. 기본 검사는 파일·상대 경로·마크다운 앵커·두 에이전트의 Skill front matter와 VFX 진입점 일치 여부를 검사한다. 실제 도구 검색·모델 호출과 새 채팅 복원 평가는 따로 기록한다.
 
 이후 현재 브랜치·HEAD, 활성 지침과 과거 기록, 코드·QA·승인·잠금 원본의 내용을 비교한다. 임시 PASS/부분 승인/최종 승인, 라이브/QA, LOCAL_ONLY/REMOTE, 외부 기술 미도입, 근거 없는 표현·중복·뒤집힌 결정을 확인한다. 모호하면 경로·범위·권위·다음 확인 자료를 보고한다. 결정을 확정하기 전에 사용자와 확인한다. [의미 검사 예시와 평가 절차](../evaluation/questions.md)
 
@@ -69,6 +76,8 @@ Git 스냅샷을 표지에 두고, 기본 읽기는 **목표·철학·개발 흐
 ## Graphify 코드 지도
 
 파일명·심볼 검색은 `rg`를 먼저 쓴다. 복잡한 호출·클래스 간 흐름·변경 영향 조사에서만 로컬 Graphify로 코드 후보를 좁힌다. 기존 `_local_refs/graphify-code-map-v1/GRAPHIFY_CODE_MAP_V1_REPORT.md`의 표본은 C# 154개에서 7 PASS / 2 PARTIAL / 1 FAIL이며 `Resolved` 발행·구독 관계가 누락됐다. 그래프와 원본 코드의 관계 종류와 호출 지점을 대조하고 Unity 이벤트, 직렬화, Prefab·Scene, Animator, ScriptableObject는 원본을 확인한다.
+
+2026-12-03 목록·SHA-256 대조에서 corpus 복사본 154개는 모두 매니페스트와 일치했다. 실제 원본에는 누락 0, 변경 2개(`BlackFlashCohesionPreview.cs`, `BlackFlashCohesionWindow.cs`)가 있었다. 기존 154개에 현 Shibuya 런타임·`Editor/BlackFlash*`·`Editor/ShibuyaPass4G*`·`Editor/ShibuyaPass4H*` C#을 합친 범위는 222개로, 68개가 지도에 없다. Shibuya 전체 288개 중 137개가 미수록이며 그중 일부는 의도된 범위 밖이다. CODEX-V7 6개, CLAUDE-V7·V8·V9 각 5개, Timing 8개는 모두 미수록이다. 기존 그래프는 이력으로 유지한다. 새 후보의 복합 호출을 조사해야 할 때 아래 방식으로 갱신한다.
 
 기존 격리 실행 파일은 `_local_refs/graphify-code-map-v1/venv/Scripts/graphify.exe`다. 복사본 폴더에서 그 실행 파일로 `query "ResolveHits CommitGradedDamage" --depth 1`처럼 조회한다. 브라우저에는 검증 폴더의 `corpus/graphify-out/graph-offline.html`을 연다.
 

@@ -68,6 +68,7 @@ Hub-launched Editor가 authentication을 갱신한 뒤 자동 Unity 실행이 �
 ## Editor가 열려 있을 때
 실제 Unity Editor가 이미 열려 있다면 unsaved work를 방해하지 않는다.
 필요하면 safe test copy / 별도 validation path를 사용한다.
+단, Unity 프로젝트 사본은 사전 승인을 받고 C 드라이브가 아닌 지정 임시 경로에 만든다. 완료 후 경로·용량을 보고하고 승인 없이 삭제하지 않는다. [AI 임시 작업 파일](../../AGENTS.md#ai-임시-작업-파일)
 
 ## 최종 보고에 포함
 - 변경 파일

@@ -7,5 +7,45 @@
 | 사용자 | 개발 방향과 재미·미술 판단, 실제 Play Mode 검수, 수정 피드백, 승인 범위 및 Git 체크포인트 결정 |
 | ChatGPT | 기획 토론, 레퍼런스 분석과 표현 의도 정리, 구현 선택지 및 Codex 명세, 결과의 비판적 리뷰와 사용자 검수 지원 |
 | Codex | 로컬 Unity·Git·데이터 확인, 합의 범위 구현, 재현 가능한 검증과 증거 생성, 보호 대상 유지 및 성공·실패·미검증 보고 |
+| Claude Code | Codex와 같은 로컬 구현·검증 역할(흑섬 독립 후보 연구 등). 공통 규칙은 [AGENTS](../../../AGENTS.md), 전용 사항은 [CLAUDE](../../../CLAUDE.md) |
 
 한국어로 자연스럽게 대화한다. 전문 용어는 쉬운 뜻과 적용 예시를 함께 설명한다. 사용자 아이디어에 이견이 있으면 이유와 대안을 제시하고, 큰 방향은 합의한다. 직접 관찰과 추론을 구분하며 답변 형식은 작업에 맞춘다. 기존 구현도 새 근거가 있으면 검토한다. [장기 협업 기록](../../handoffs/JJK_CHAT_HANDOFF_2026-11-02.md) · [프로젝트 철학](../project-overview.md) · [세션 연속성](session-continuity.md)
+
+## Unity 작업과 PC 사용
+
+2026-11-28 사용자 지침. 작업 중 사용자가 PC를 사용할 수 있도록 PowerShell·CLI → Unity Batch Mode → 기존 Editor API·자동화 스크립트 → 기존 QA·렌더링 캡처 도구 → 저장된 로그·이미지·영상 순으로 활용한다. 이 경로로 해결할 수 없을 때 해당 UI 작업을 설명하고, 명시적 사전 승인 후에만 Computer Use로 마우스·키보드를 제어한다.
+
+Unity 실행 시 불필요한 포커스 전환을 피하고, VFX 캡처에는 그래픽 장치를 유지한다. 기존 PASS와 저장된 증거를 재사용하며 필요한 로그 구간과 프레임만 읽는다. 변경한 VFX에 필요한 렌더링과 검증은 수행한다. [프로젝트 지침](../../../AGENTS.md#unity-검증-전에) · [Unity 검증 절차](../../workflows/UNITY_VALIDATION.md)
+
+## 임시 작업 파일과 디스크
+
+2026-11-29 사용자 지침. C 드라이브 용량을 보호하기 위해 AI의 대용량 임시 파일과 임시 Unity 프로젝트를 C 드라이브에 만들지 않는다. Claude는 Git에서 제외되는 `D:\JJK_game\_local_refs\claude\`의 `scratch/`·`analysis/`·`captures/` 중 필요한 폴더만 쓴다. 정식 QA와 문서는 기존 위치에 둔다. Unity 프로젝트 전체 복제는 사전 승인 사항이다. 작업이 끝나면 남은 임시 파일의 경로와 용량을 보고하고, 삭제는 사용자 승인 후에만 한다. 계기는 CLAUDE-V1 작업에서 열린 Editor를 피하려고 만든 약 2.0GB 검증 사본이다. [프로젝트 지침](../../../AGENTS.md#ai-임시-작업-파일) · [CLAUDE-V1 보고서](../../SHIBUYA_BLACK_FLASH_CLAUDE_V1_REVIEW.md#6-기술-검증)
+
+## AI 개발 효율 도구
+
+2026-12-02 KST · 사용자 요청. 목표는 품질을 유지하면서 반복 탐색과 과잉 구현을 줄이는 것이다. 절약률은 측정하지 않았다.
+
+| 항목 | 상태 | 내용 |
+| --- | --- | --- |
+| 구현 크기 원칙 | 설정 완료 | [AGENTS](../../../AGENTS.md#구현-크기-원칙). [Ponytail](https://github.com/DietrichGebert/ponytail)(MIT, © 2026 DietrichGebert)의 [Skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md)에서 선별. 플러그인·Skill 미설치. 제작자 벤치마크(출력 토큰 55% 수준 등)는 제작자 측정이며 우리 환경의 절감률이 아니다 |
+| `CLAUDE.md` | 설정 완료 | `@AGENTS.md`를 불러오고 Claude 전용 사항만 둔다. 새 세션의 `/context`(Memory files)·`/memory`에서 두 파일이 보이는지 확인한다. [공식 메모리 문서](https://code.claude.com/docs/en/memory) |
+| `jjk-explorer` | 설정 완료 | [.claude/agents/jjk-explorer.md](../../../.claude/agents/jjk-explorer.md). Haiku, `Read·Glob·Grep`만, `omitClaudeMd`로 긴 지침을 싣지 않는다. 기본 Explore와 전역 설정은 바꾸지 않았다. [공식 서브에이전트 문서](https://code.claude.com/docs/en/sub-agents) |
+| Advisor | 사용 준비만 | 아래 참고. 켠 상태의 동작은 확인하지 않았다 |
+| Graphify | 기존 환경 유지 · 지도 오래됨 | 2026-12-03 대조에서 기존 154개 가운데 원본 2개가 바뀌고, 현 비교 범위 68개가 미수록이었다. Codex와 Claude 모두 [코드 지도 조회·갱신 절차](session-continuity.md#graphify-코드-지도)를 따른다. |
+| OmniRoute | 도입하지 않음 | 사용자 결정 |
+
+### Advisor 사용 방법
+
+[공식 문서](https://code.claude.com/docs/en/advisor) 기준. 실험 기능이며, 상위 모델이 대화 전체를 보고 중요한 지점에서 조언한다.
+
+- 켜기 `/advisor opus`, 끄기 `/advisor off`, 선택 목록 `/advisor`, 사용량 `/usage`. 모델 변경은 `/model sonnet`.
+- `/advisor`로 켠 값은 **사용자 설정**의 `advisorModel`에 저장되어 다음 세션과 다른 프로젝트에도 남는다. 작업이 끝나면 `off`로 끈다. 한 세션만 쓰려면 CLI의 `claude --advisor opus`.
+- 구독에서는 조언 토큰이 플랜 한도에 포함된다.
+- **서브에이전트도 Advisor를 상속한다.** Advisor를 켠 세션에서 `jjk-explorer`를 부르면 Haiku도 Opus를 호출할 수 있다. 공식 문서에서 서브에이전트별로 끄는 방법은 확인하지 못했다. Advisor를 켠 동안은 탐색을 직접 하거나 호출 횟수를 줄인다.
+- 문서에 VS Code 확장과 CLI의 차이는 적혀 있지 않다.
+
+권장: 일반 기능은 Sonnet(필요하면 Opus Advisor), 단순 문서·설정은 Sonnet, 복잡한 설계는 Opus나 고성능 Codex, 흑섬 레퍼런스·아트 디렉션은 Opus 직접.
+
+### 효과 기록
+
+별도 벤치마크는 하지 않는다. 실제 작업에서 필요할 때 작업 종류, 모델·추론 수준, 탐색 방식, 수정 횟수, 확인 가능한 사용량, 소요 시간, 검증 결과, 사용자 만족도를 남긴다.

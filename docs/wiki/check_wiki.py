@@ -13,6 +13,7 @@ SKILLS = (
     "jjk-session-handoff",
     "jjk-wiki-ingest",
     "jjk-wiki-lint",
+    "jjk-vfx-craft",
 )
 REQUIRED = (
     "index.md",
@@ -23,6 +24,7 @@ REQUIRED = (
     "vfx/black-flash.md",
     "vfx/black-flash-history.md",
     "vfx/visual-direction.md",
+    "vfx/craft-workflow.md",
     "decisions/index.md",
     "workflows/collaboration.md",
     "workflows/session-continuity.md",
@@ -32,7 +34,11 @@ REQUIRED = (
 )
 ENTRY_FILES = (
     "AGENTS.md",
+    "CLAUDE.md",
     "docs/NEW_CHAT_BOOTSTRAP.md",
+    "docs/CURRENT_HANDOFF.md",
+    "docs/active/CURRENT_TASK.md",
+    "docs/handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md",
     "docs/handoffs/JJK_SESSION_HANDOFF_TEMPLATE.md",
 )
 LINK = re.compile(r"\[[^\]\n]*\]\((<[^>\n]+>|[^()\s]+)(?:[ \t]+\"[^\"]*\")?\)")
@@ -100,12 +106,17 @@ def skill_problem(markdown, expected_name):
 
 def inspect(root):
     wiki = root / "docs/wiki"
-    skills = {root / ".agents/skills" / name / "SKILL.md": name for name in SKILLS}
+    skills = {
+        root / host / "skills" / name / "SKILL.md": name
+        for host in (".agents", ".claude")
+        for name in SKILLS
+    }
     paths = {wiki / rel for rel in REQUIRED}
     paths.update(wiki.rglob("*.md"))
     paths.update(root / rel for rel in ENTRY_FILES)
     paths.update(skills)
     problems = []
+    craft_entries = []
     link_count = 0
     for path in sorted(paths):
         label = path.relative_to(root).as_posix()
@@ -120,6 +131,8 @@ def inspect(root):
             problem = skill_problem(markdown, skills[path])
             if problem:
                 problems.append(f"{label}: {problem}")
+            if skills[path] == "jjk-vfx-craft":
+                craft_entries.append(markdown)
         if label == "docs/NEW_CHAT_BOOTSTRAP.md" and HARDCODED_REF.search(markdown):
             problems.append(f"{label}: active bootstrap must resolve the current branch and SHA")
         for match in LINK.finditer(FENCED_CODE.sub("", markdown)):
@@ -130,6 +143,8 @@ def inspect(root):
             if problem:
                 problems.append(f"{label}: {match[1]}: {problem}")
             link_count += 1
+    if len(craft_entries) == 2 and craft_entries[0] != craft_entries[1]:
+        problems.append("jjk-vfx-craft: Codex and Claude entry instructions differ")
     return problems, len(paths), link_count
 
 

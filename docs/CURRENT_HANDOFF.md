@@ -2,6 +2,14 @@
 
 현재 재개 지점과 다음 후보는 [CURRENT_TASK의 현재 상태](active/CURRENT_TASK.md#현재-상태)에서 관리한다. [Wiki 인덱스](wiki/index.md)에서 관련 주제와 원본을 찾는다. 아래 섹션의 날짜·검증·다음 단계는 각 체크포인트 당시의 기록이다.
 
+## 2026-12-04 · Knowledge System V2
+
+V9 Timing QA는 기술 검증을 통과했고 사용자 시각 검수에서는 불합격했다. 기존 V9 대비 타격감·타이밍 개선을 체감하기 어려웠고, 검붉은 파열 표현에도 아쉬움이 남았다. 다음 작업은 Claude Code에서 `/jjk-vfx-craft`로 독립 재분석 및 구현을 진행하는 것이다. [현재 작업](active/CURRENT_TASK.md#현재-상태) · [직접 검수 원문](SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#2026-12-04-사용자-직접-검수)
+
+같은 PC의 Codex·Claude Code는 실제 작업 트리를 읽는다. 일반 ChatGPT는 작업 브랜치의 실제 원격 상태와 [Bootstrap](NEW_CHAT_BOOTSTRAP.md)을 우선하고, QA 영상·후보 코드처럼 로컬 근거가 필요하면 [Context Pack](wiki/workflows/session-continuity.md#읽기-전용-context-pack)을 받는다.
+
+[공용 VFX 제작 절차](wiki/vfx/craft-workflow.md), [외부 기술 활용 근거](wiki/research/external-vfx-technology.md#timing-qa에서-확인한-적용), [체크포인트 목록과 로컬 자료](handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md)에서 재개한다.
+
 ## PASS4H WIP 체크포인트 보존 범위 (2026-11-02)
 
 **시각적 최종 승인 아님. 실제 전투는 REV1 유지.** A/B/C, BASE/T/S/TS 및 새 L2/L3는 독립 QA 시제품이며 실제 전투를 대체하지 않았다. 새 L2/L3의 기술 검증은 단일3 PASS/0 FAIL/0 SKIP이고 시각 품질은 USER VERIFIED가 아니다.
