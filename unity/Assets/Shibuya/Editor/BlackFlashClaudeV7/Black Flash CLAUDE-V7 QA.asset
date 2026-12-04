@@ -1,0 +1,484 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7a361edc8441fc47ad1192afcb27758, type: 3}
+  m_Name: Black Flash CLAUDE-V7 QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashClaudeV7Profile
+  featNoWhite: 1
+  featDarkRed: 1
+  featSphere: 1
+  featDeepBlack: 1
+  featThin: 1
+  featInk: 1
+  featRedraw: 1
+  featPressure: 1
+  featRedHold: 1
+  featPeakDensity: 1
+  featSwaps: 1
+  featWeb: 1
+  featRadial: 1
+  featCamera: 1
+  maskShader: {fileID: 4800000, guid: d099d3f01f74d6541bc4e6a0cbef62f4, type: 3}
+  emitShader: {fileID: 4800000, guid: 235b82b82463358449d0b1ffb678879c, type: 3}
+  compositeShader: {fileID: 4800000, guid: acaf5848599ada945b7571426133956f, type: 3}
+  size: 1
+  timeScale: 1
+  poseStep: 0.033333335
+  seed: 2911
+  strikeDirection: {x: 1, y: 0, z: 0}
+  playback: 1
+  l0:
+    start: 0
+    lifetime: 0.3
+    strength: 1
+    size: 1
+  impactFrame: 0
+  negativeEnd: 0.067
+  negativeStrength: 1
+  pinchEnd: 0.03
+  pinchStrength: 0.05
+  gradeStart: 0.045
+  gradeHoldEnd: 0.25
+  gradeEnd: 0.42
+  gradeStrength: 0.92
+  gradeRadius: 0.75
+  gradeEdge: 0.72
+  gradeContrast: 1.7
+  radialBlurEnd: 0.36
+  radialBlur: 0.24
+  lowIntensity: 0.35
+  l1:
+    start: 0
+    lifetime: 0.13
+    strength: 1
+    size: 1
+  contactColor: {r: 4, g: 3.7, b: 3.9, a: 1}
+  contactSize: 0.55
+  popRadius: 2.6
+  popStrength: 0.9
+  contactSpikes: 6
+  l2:
+    start: 0
+    lifetime: 0.6
+    strength: 1
+    size: 1
+  waves:
+  - label: "A \uCCAB \uD30C\uC5F4"
+    enabled: 1
+    peak: 1
+    seed: 11
+    ignite: 0
+    holdUntil: 0.16
+    eraseEnd: 0.26
+    dominant: 2
+    secondary: 5
+    lengthMin: 8
+    lengthMax: 11
+    secondaryScale: 0.55
+    widthMax: 0.62
+    bodyPosition: 0.3
+    shortSideRatio: 0.45
+    passOffset: 0.12
+    kinks: 3
+    barbs: 3
+    kinkAmount: 0.07
+    jitter: 0.3
+    dominantSeparation: 100
+    center: {x: 0, y: 0, z: 0}
+  - label: "B \uAD50\uCCB4"
+    enabled: 1
+    peak: 1
+    seed: 23
+    ignite: 0
+    holdUntil: 0.16
+    eraseEnd: 0.26
+    dominant: 3
+    secondary: 3
+    lengthMin: 7
+    lengthMax: 10
+    secondaryScale: 0.55
+    widthMax: 0.56
+    bodyPosition: 0.3
+    shortSideRatio: 0.45
+    passOffset: 0.2
+    kinks: 3
+    barbs: 3
+    kinkAmount: 0.07
+    jitter: 0.3
+    dominantSeparation: 72
+    center: {x: 0, y: 0, z: 0}
+  - label: "C \uAD50\uCCB4"
+    enabled: 1
+    peak: 1
+    seed: 41
+    ignite: 0
+    holdUntil: 0.16
+    eraseEnd: 0.26
+    dominant: 1
+    secondary: 7
+    lengthMin: 9
+    lengthMax: 12.5
+    secondaryScale: 0.45
+    widthMax: 0.7
+    bodyPosition: 0.3
+    shortSideRatio: 0.45
+    passOffset: 0.12
+    kinks: 4
+    barbs: 3
+    kinkAmount: 0.07
+    jitter: 0.3
+    dominantSeparation: 120
+    center: {x: -0.2, y: 0.1, z: 0.15}
+  - label: "D \uAD50\uCCB4"
+    enabled: 1
+    peak: 1
+    seed: 59
+    ignite: 0
+    holdUntil: 0.16
+    eraseEnd: 0.26
+    dominant: 2
+    secondary: 4
+    lengthMin: 6
+    lengthMax: 9
+    secondaryScale: 0.55
+    widthMax: 0.5
+    bodyPosition: 0.3
+    shortSideRatio: 0.45
+    passOffset: 0.3
+    kinks: 3
+    barbs: 3
+    kinkAmount: 0.07
+    jitter: 0.3
+    dominantSeparation: 55
+    center: {x: 0.25, y: -0.1, z: -0.1}
+  - label: "E \uC7AC\uC810\uD654"
+    enabled: 1
+    peak: 0
+    seed: 37
+    ignite: 0.42
+    holdUntil: 0.5
+    eraseEnd: 0.58
+    dominant: 1
+    secondary: 3
+    lengthMin: 2.6
+    lengthMax: 3.6
+    secondaryScale: 0.55
+    widthMax: 0.3
+    bodyPosition: 0.3
+    shortSideRatio: 0.45
+    passOffset: 0.12
+    kinks: 2
+    barbs: 2
+    kinkAmount: 0.07
+    jitter: 0.3
+    dominantSeparation: 90
+    center: {x: 0.15, y: 0.2, z: -0.1}
+  autoSwap: 1
+  swapInterval: 0.067
+  swapOverlap: 0.03
+  strokeLengthScale: 1
+  strokeWidthScale: 1
+  families:
+  - label: "A \uC8FC \uAD00\uD1B5 \uB2E4\uBC1C"
+    enabled: 1
+    azimuth: 214
+    elevation: 40
+    parallelSpread: 7
+    slots: 3
+    lengthMin: 8.5
+    lengthMax: 12.5
+    widthMin: 0.58
+    widthMax: 0.95
+    lateralSpread: 1.3
+    depthSpread: 0.7
+    offset: {x: 0, y: 0, z: 0}
+    startDelay: 0
+    curveChance: 0.12
+    broadChance: 0
+    chipChance: 0
+    accent: 1
+    thinScale: 0.58
+  - label: "B \uAD50\uCC28 \uB2E4\uBC1C"
+    enabled: 1
+    azimuth: 46
+    elevation: 34
+    parallelSpread: 9
+    slots: 3
+    lengthMin: 7.5
+    lengthMax: 10.5
+    widthMin: 0.48
+    widthMax: 0.78
+    lateralSpread: 1.1
+    depthSpread: 0.8
+    offset: {x: 0.1, y: 0.1, z: 0}
+    startDelay: 0.033
+    curveChance: 0.25
+    broadChance: 0.12
+    chipChance: 0
+    accent: 0.8
+    thinScale: 0.42
+  - label: "C \uB0AE\uC740 \uC870\uAC01 \uB2E4\uBC1C"
+    enabled: 1
+    azimuth: 148
+    elevation: -18
+    parallelSpread: 14
+    slots: 4
+    lengthMin: 3
+    lengthMax: 6
+    widthMin: 0.25
+    widthMax: 0.5
+    lateralSpread: 1.6
+    depthSpread: 1
+    offset: {x: -0.2, y: -0.15, z: 0.1}
+    startDelay: 0.05
+    curveChance: 0.15
+    broadChance: 0.3
+    chipChance: 0.3
+    accent: 0.6
+    thinScale: 0.28
+  redrawStep: 0.033333335
+  lifeMin: 0.067
+  lifeMax: 0.133
+  holdChance: 0.45
+  gapChance: 0.25
+  thinDeathChance: 0.3
+  strokeEnd: 0.27
+  angleJitter: 6
+  lengthJitter: 0.2
+  widthJitter: 0.35
+  contourJitter: 0.8
+  asymmetry: 0.45
+  kinkAmount: 0.05
+  barbChance: 0.5
+  companionChance: 0.35
+  reigniteScale: 0.45
+  pressureStart: 0.05
+  pressureLife: 0.42
+  pressureLength: 6
+  pressureAngle: 40
+  pressureOffset: 0.4
+  pressureOpacity: 0.6
+  pressurePetals: 7
+  pressureColor: {r: 1.25, g: 1.2, b: 1.22, a: 1}
+  arcStart: 0.1
+  arcLife: 0.3
+  arcRadius: 3.2
+  arcWidth: 0.14
+  arcStrength: 0.9
+  inkBlack: {r: 0.0012, g: 0, b: 0.0005, a: 1}
+  bodyProtect: 0.3
+  thinJitter: 0.35
+  thinRimScale: 0.62
+  thinGlowScale: 0.85
+  thinKinkBoost: 1.6
+  inkEdge: 0.45
+  inkTip: 0.16
+  inkScale: 9
+  inkDissolveBase: 0.12
+  inkDeathDissolve: 0.62
+  inkResidue: 0.2
+  inkSmudgeOpacity: 0.5
+  inkSmudgeWidth: 2.4
+  inkDropCount: 3
+  inkSmudgeColor: {r: 0.05, g: 0.008, b: 0.012, a: 1}
+  darkFieldScale: 0.55
+  darkGradeContrast: 2.4
+  darkRimScale: 1.15
+  darkGlowWide: 0.55
+  darkPressureOpacity: 0.32
+  darkArcStrength: 0.5
+  darkSmokeColor: {r: 0.05, g: 0.02, b: 0.025, a: 1}
+  darkRimColor: {r: 2.6, g: 0.05, b: 0.04, a: 1}
+  darkGlowColor: {r: 1.5, g: 0.015, b: 0.03, a: 1}
+  darkFieldHot: {r: 2.2, g: 0.06, b: 0.05, a: 1}
+  sphereStart: 0
+  sphereHold: 0.17
+  sphereEnd: 0.34
+  sphereRadius0: 0.6
+  sphereRadius1: 3.2
+  tendrilCount: 44
+  tendrilLifeMin: 1
+  tendrilLifeMax: 3
+  tendrilSegMin: 5
+  tendrilSegMax: 9
+  reigniteTendrils: 12
+  tendrilLengthMin: 0.9
+  tendrilLengthMax: 3
+  tendrilReachChance: 0.18
+  reachLengthMin: 4
+  reachLengthMax: 7
+  tendrilWidthMin: 0.06
+  tendrilWidthMax: 0.19
+  tendrilTurnMin: 25
+  tendrilTurnMax: 75
+  tendrilCurl: 0.5
+  tendrilForkChance: 0.2
+  haloWidth: 1.7
+  darkBodyProtect: 0.03
+  haloColor: {r: 1.6, g: 0.02, b: 0.02, a: 1}
+  emberCount: 10
+  emberEnd: 0.5
+  emberRadius: 0.8
+  emberWidth: 0.035
+  emberSegment: 0.16
+  emberColor: {r: 3.4, g: 0.32, b: 0.06, a: 1}
+  cloudCount: 8
+  cloudStart: 0.02
+  cloudLife: 0.45
+  cloudSize0: 1
+  cloudSize1: 3.2
+  cloudSpread: 0.6
+  cloudOpacity: 0.85
+  cloudRedLight: 0.15
+  cloudOcclude: 0.85
+  cloudColor: {r: 0.025, g: 0.004, b: 0.007, a: 1}
+  longCount: 3
+  longSegments: 9
+  longStart: 0.02
+  longEnd: 0.22
+  longLengthMin: 6
+  longLengthMax: 10
+  longWidthMin: 0.26
+  longWidthMax: 0.52
+  longTurnMin: 20
+  longTurnMax: 50
+  longSkipChance: 0.3
+  blackColor: {r: 0.012, g: 0.004, b: 0.006, a: 1}
+  l3:
+    start: 0
+    lifetime: 0.62
+    strength: 1
+    size: 1
+  rimColor: {r: 2.4, g: 0.16, b: 0.14, a: 1}
+  rimWidth: 2.1
+  glowColor: {r: 1.6, g: 0.05, b: 0.07, a: 1}
+  glowTight: 1.1
+  glowWide: 1.4
+  glowTightRadius: 5
+  glowWideRadius: 26
+  fieldColor: {r: 1.5, g: 0.08, b: 0.07, a: 1}
+  fieldHotColor: {r: 2.6, g: 0.7, b: 0.55, a: 1}
+  fieldStrength: 1.1
+  fieldRadius: 3.6
+  fieldStreaks: 0.55
+  fieldEnd: 0.36
+  l4:
+    start: 0.015
+    lifetime: 0.3
+    strength: 1
+    size: 1
+  pctStrength: 1
+  pctSize: 1.35
+  shockStrength: 0.028
+  shockRadius: 7
+  shockWidth: 0.9
+  streakStrength: 0.55
+  streakCount: 46
+  streakInner: 1.2
+  streakOuter: 9
+  streakColor: {r: 1.4, g: 1.35, b: 1.4, a: 1}
+  releaseStart: 0.2
+  releaseLife: 0.24
+  releaseStrength: 0.8
+  directionalBias: 1.2
+  l5:
+    start: 0.02
+    lifetime: 0.9
+    strength: 1
+    size: 1
+  chipCount: 56
+  chipSizeMin: 0.07
+  chipSizeMax: 0.24
+  chipClingRadius: 0.9
+  ejectStart: 0.15
+  ejectSpread: 0.12
+  ejectSpeedMin: 7
+  ejectSpeedMax: 17
+  ejectDrag: 3.5
+  chipLife: 0.5
+  chipGravity: 5
+  speckCount: 26
+  speckSizeMin: 0.05
+  speckSizeMax: 0.15
+  speckSpawnStart: 0.14
+  speckSpawnEnd: 0.4
+  speckRadiusMin: 1
+  speckRadiusMax: 4.6
+  speckLife: 0.45
+  speckDrift: 0.9
+  peakSpeckCount: 34
+  peakSpeckStart: 0.067
+  peakSpeckEnd: 0.2
+  peakSpeckLife: 0.22
+  peakSpeckRadiusMin: 1.2
+  peakSpeckRadiusMax: 6.5
+  smokeCount: 9
+  smokeStart: 0.1
+  smokeLife: 0.75
+  smokeSizeStart: 0.7
+  smokeSizeEnd: 2.6
+  smokeOpacity: 0.5
+  smokeTravel: 1.6
+  smokeColor: {r: 0.2, g: 0.17, b: 0.17, a: 1}
+  smokeGlow: {r: 0.6, g: 0.04, b: 0.04, a: 1}
+  l6:
+    start: 0.06
+    lifetime: 0.84
+    strength: 1
+    size: 1
+  webStart: 0.067
+  webEnd: 0.27
+  webLengthMin: 2.5
+  webLengthMax: 7.5
+  webWidth: 0.05
+  webCount: 14
+  webColor: {r: 3.6, g: 0.2, b: 0.16, a: 1}
+  boltStart: 0.1
+  boltCount: 6
+  boltSpread: 0.14
+  boltLengthMin: 5
+  boltLengthMax: 9.5
+  boltTravel: 0.075
+  boltLife: 0.26
+  boltWidth: 0.085
+  crawlCount: 9
+  crawlStart: 0.4
+  crawlEnd: 0.88
+  crawlLife: 0.1
+  crawlLength: 1.6
+  boltColor: {r: 3.2, g: 0.22, b: 0.18, a: 1}
+  l7:
+    start: 0
+    lifetime: 0.58
+    strength: 1
+    size: 1
+  nestRadius: 1.35
+  nestEnd: 0.34
+  nestFade: 0.08
+  nestCount: 22
+  nestBlackRatio: 0.42
+  nestWidth: 0.075
+  nestSegment: 0.26
+  nestHotColor: {r: 4.2, g: 0.55, b: 0.42, a: 1}
+  reigniteAt: 0.42
+  reigniteEnd: 0.6
+  peakNestBonus: 8
+  cameraFeedback: 1
+  shakeAmplitude: 0.011
+  shakeFrequency: 30
+  shakeEnd: 0.22
+  zoomPunch: 0.06
+  zoomEnd: 0.26
+  reigniteCount: 11
+  orbCount: 3
+  orbRadiusMin: 0.17
+  orbRadiusMax: 0.3
+  orbEnd: 0.34

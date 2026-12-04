@@ -7,7 +7,9 @@
 | 사용자 | 개발 방향과 재미·미술 판단, 실제 Play Mode 검수, 수정 피드백, 승인 범위 및 Git 체크포인트 결정 |
 | ChatGPT | 기획 토론, 레퍼런스 분석과 표현 의도 정리, 구현 선택지 및 Codex 명세, 결과의 비판적 리뷰와 사용자 검수 지원 |
 | Codex | 로컬 Unity·Git·데이터 확인, 합의 범위 구현, 재현 가능한 검증과 증거 생성, 보호 대상 유지 및 성공·실패·미검증 보고 |
-| Claude Code | Codex와 같은 로컬 구현·검증 역할(흑섬 독립 후보 연구 등). 공통 규칙은 [AGENTS](../../../AGENTS.md), 전용 사항은 [CLAUDE](../../../CLAUDE.md) |
+| Claude Code | Codex와 같은 로컬 구현·검증 역할(흑섬 후보 연구와 최종안 제작 등). 공통 규칙은 [AGENTS](../../../AGENTS.md), 전용 사항은 [CLAUDE](../../../CLAUDE.md) |
+
+위 역할과 순서는 지금까지의 운영 방식이며 고정된 정답이 아니다. 담당·도구·절차는 새 근거와 사용자 판단에 따라 바꾼다. 과거 제작 방법도 같은 방식으로 다시 검토한다.
 
 한국어로 자연스럽게 대화한다. 전문 용어는 쉬운 뜻과 적용 예시를 함께 설명한다. 사용자 아이디어에 이견이 있으면 이유와 대안을 제시하고, 큰 방향은 합의한다. 직접 관찰과 추론을 구분하며 답변 형식은 작업에 맞춘다. 기존 구현도 새 근거가 있으면 검토한다. [장기 협업 기록](../../handoffs/JJK_CHAT_HANDOFF_2026-11-02.md) · [프로젝트 철학](../project-overview.md) · [세션 연속성](session-continuity.md)
 
@@ -30,7 +32,7 @@ Unity 실행 시 불필요한 포커스 전환을 피하고, VFX 캡처에는 �
 | 구현 크기 원칙 | 설정 완료 | [AGENTS](../../../AGENTS.md#구현-크기-원칙). [Ponytail](https://github.com/DietrichGebert/ponytail)(MIT, © 2026 DietrichGebert)의 [Skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md)에서 선별. 플러그인·Skill 미설치. 제작자 벤치마크(출력 토큰 55% 수준 등)는 제작자 측정이며 우리 환경의 절감률이 아니다 |
 | `CLAUDE.md` | 설정 완료 | `@AGENTS.md`를 불러오고 Claude 전용 사항만 둔다. 새 세션의 `/context`(Memory files)·`/memory`에서 두 파일이 보이는지 확인한다. [공식 메모리 문서](https://code.claude.com/docs/en/memory) |
 | `jjk-explorer` | 설정 완료 | [.claude/agents/jjk-explorer.md](../../../.claude/agents/jjk-explorer.md). Haiku, `Read·Glob·Grep`만, `omitClaudeMd`로 긴 지침을 싣지 않는다. 기본 Explore와 전역 설정은 바꾸지 않았다. [공식 서브에이전트 문서](https://code.claude.com/docs/en/sub-agents) |
-| Advisor | 사용 준비만 | 아래 참고. 켠 상태의 동작은 확인하지 않았다 |
+| Advisor | 실제 작업에서 작동 확인 | 아래 [모델 분담 실험](#모델-분담-실험-2026-12-04). 사용량 절감은 미확정 |
 | Graphify | 기존 환경 유지 · 지도 오래됨 | 2026-12-03 대조에서 기존 154개 가운데 원본 2개가 바뀌고, 현 비교 범위 68개가 미수록이었다. Codex와 Claude 모두 [코드 지도 조회·갱신 절차](session-continuity.md#graphify-코드-지도)를 따른다. |
 | OmniRoute | 도입하지 않음 | 사용자 결정 |
 
@@ -45,6 +47,18 @@ Unity 실행 시 불필요한 포커스 전환을 피하고, VFX 캡처에는 �
 - 문서에 VS Code 확장과 CLI의 차이는 적혀 있지 않다.
 
 권장: 일반 기능은 Sonnet(필요하면 Opus Advisor), 단순 문서·설정은 Sonnet, 복잡한 설계는 Opus나 고성능 Codex, 흑섬 레퍼런스·아트 디렉션은 Opus 직접.
+
+### 모델 분담 실험 (2026-12-04)
+
+Sonnet 메인 + Opus Advisor + `jjk-explorer`(Haiku) 분담을 흑섬 마무리 작업에서 사용했다.
+
+| 작업 | Advisor | Haiku 탐색 | 기록 |
+| --- | --- | --- | --- |
+| Impact Frame D2 | 응답 3회 | 1회 | [D2 분담 기록](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#108-모델-분담-기록) |
+| Impact Frame D3 | 2회 | 0회 | [D3 §11.9](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#119-모델-분담-2026-12-04-21052125) |
+
+- **작동은 확인했다.** Advisor 제안(극성 반전, 두 톤 순도 지표, 연결 윤곽 기본 끔 등)이 실제 결정에 반영됐다.
+- **사용량 절감 효과는 미확정이다.** 비교 기준 실행이 없고 `/usage`를 읽지 못했다. Advisor는 호출마다 긴 대화 전체를 읽었고(D2에서 회당 약 17만 입력 토큰), Haiku 탐색 뒤에도 메인이 원본을 다시 읽었다.
 
 ### 효과 기록
 

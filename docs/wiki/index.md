@@ -1,6 +1,6 @@
 # JJK_game Wiki
 
-시부야 공통 전투 MVP와 흑섬 VFX 중심의 문서 지도.
+시부야 공통 전투 MVP의 문서 지도. 흑섬 VFX 외형 연구는 2026-12-04 종료했다(실전 통합 전).
 
 ## 세션 복원
 
@@ -17,6 +17,8 @@
 | [결정 인덱스](decisions/index.md) · [외부 VFX 기술](research/external-vfx-technology.md) | 승인 범위의 원본과 NovaShader 등 외부 연구의 도입 상태 |
 | [협업](workflows/collaboration.md) · [세션 연속성](workflows/session-continuity.md) | 역할, Resume, Handoff, Ingest, Lint, Context Pack과 호출 예시 |
 | [지식 규칙](schema.md) · [변경 이력](log.md) | 상태·출처·갱신 기준과 주요 변경 |
+
+흑섬 승인 자산의 Git 저장 범위와 복원 조건은 [흑섬 최종 체크포인트](../handoffs/JJK_BLACK_FLASH_FINAL_CHECKPOINT.md)에 있다.
 
 각 주제에서 필요한 원본 구간만 확인한다. 로컬 미커밋 자료와 `unity/Logs/`, `_local_refs/`는 사용자가 필요한 부분을 [Context Pack](workflows/session-continuity.md#읽기-전용-context-pack)으로 제공할 수 있다. [새 세션 평가 절차](evaluation/questions.md)는 시험할 때 사용한다.
 

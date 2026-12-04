@@ -18,6 +18,10 @@
 
 Scenario 검수 원칙을 약 389ms 연속 적중, 잔류 두 앵커 겹침과 종료 검증에 사용했다. 기존에도 대표 카메라·단계 검사와 독립 GPU 캡처가 있었다. Unity Reference VFX의 적용은 V9 외형과 샘플 고정, RNG-VFX의 적용은 잔류 C#의 고정 시드·나이에 따른 개별 경로와 짧은 점화다. 원본 영상, QA 로그, 코드는 로컬 근거다. 외부 방식 유무를 두고 한 독립 비교와 경기 부하·실청취가 없어 제작 시간·시각 품질 기여는 미검증이다. [외부 기술 시험과 한계](../../SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#공개-기술-시험-결과) · [로컬 근거 경로](../../handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md#로컬에-보존할-자료)
 
+## Impact Frame V1에서 확인한 적용
+
+2026-12-04 · Unity 6000.3.20f1 / URP 17.3.0. Full Screen Pass와 Render Graph 패스는 둘 다 URP 렌더러에 Renderer Feature를 추가해야 하므로, 공용 렌더러 에셋을 바꾸지 않는 독립 QA에서는 `CommandBuffer` + `Graphics.ExecuteCommandBuffer`로 선택 렌더러만 별도 버퍼에 그렸다. 실측 주의점: `SetViewProjectionMatrices`에는 보정 전 투영 행렬을 넘긴다(GPU 보정 행렬을 넘기면 깊이 비교가 뒤집힌다). 그리기별 역할 값은 `SetGlobalFloat` 대신 `MaterialPropertyBlock`으로 넘긴다. `SkinnedMeshRenderer.BakeMesh(mesh, true)` 결과는 렌더러 축척을 뺀 로컬 공간이라 `localToWorldMatrix`로 그린다. [UnityURP-AnimeStyleCelShader](https://github.com/hatfullr/UnityURP-AnimeStyleCelShader)의 깊이·법선·색 윤곽 원리는 참고만 했다(URP 13 시기, Unmaintained). [보고서](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#8-실패와-수정)
+
 ## 이전 연구와 자체 구현
 
 2026-11-27 KST · 공개 자료 조사 요약. 조사 문서가 참조하는 일부 흑섬 QA 근거는 [로컬 전용](../log.md#체크포인트에서-제외한-로컬-원본)이다. [팬텀 퍼레이드 기술 조사 원본](../../references/PHANTOM_PARADE_TECH_RESEARCH.md)

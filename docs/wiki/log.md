@@ -1,5 +1,49 @@
 # Wiki 변경 이력
 
+## 2026-12-05 · 흑섬 체크포인트 점검과 새 세션 준비
+
+저장 manifest와 체크포인트 문서를 추가했다. Bootstrap, 프로젝트 방향(전환 이유·흐름), 협업(모델 분담 결과), 선호 요약, 결정 인덱스, 평가 정답 갱신 표시, CURRENT_TASK의 현재 구간 정리, 잠금 문서의 줄바꿈 해시를 반영했다. 승인 값과 범위는 바꾸지 않았다. 같은 날 사용자가 저장·commit·push를 승인해 FBX 생성 스크립트 9개를 목록에 더했고, `organizationId` 검토를 별도 미해결로 남겼다. [체크포인트](../handoffs/JJK_BLACK_FLASH_FINAL_CHECKPOINT.md)
+
+## 2026-12-04 · 흑섬 VFX 외형 연구 종료
+
+사용자 최종 검수(D3 선택, 연결 윤곽 OFF, 만족)를 잠금 문서에 기록하고 외형 연구를 닫았다. 공용 제작 지식에 핵심 원리와 실패 경험을 정리했다. 실전 통합 등은 미완료로 분리했다. [잠금 문서](../locked/USER_VERIFIED_SETTINGS.md)
+
+## 2026-12-04 · Impact Frame D3와 흑섬 마무리 후보
+
+LOCAL_ONLY. D2 검수 원문, 극성 반전 구성과 설정값, 연결 윤곽 선택 항목(기본 끔), 실패 3건, Claude의 시각 판단과 남은 사용자 판단을 기록했다. [D3 절](../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#11-d3-마무리-후보)
+
+## 2026-12-04 · Impact Frame D2와 모델 분담 첫 실전
+
+LOCAL_ONLY. 사용자 검수 원문(C 선호, D 점무늬 개선, 67ms), D2 구현·검증, 실패 6건, 남은 판단 2건을 기록했다. Sonnet 메인 + Opus Advisor + jjk-explorer(Haiku) 분담을 처음 실제로 사용했다. [D2 절](../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#10-d2-후속)
+
+## 2026-12-04 · JJK Impact Frame System V1
+
+LOCAL_ONLY. 흰 화면 피드백 원문, 레퍼런스 흰 신호 판독, 공용 임팩트 프레임 설계와 기술 선택(Full Screen Pass·Render Graph 대신 CommandBuffer 캐릭터 버퍼), 후보 A~E, 기술 22 PASS, 실패 6건과 한계를 기록했다. [보고서](../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md)
+
+## 2026-12-04 · V12 사용자 비교 검수와 최종 프리셋
+
+LOCAL_ONLY. 사용자 선택·만족 원문, 승인 범위(개별 설정 긍정 / 최종 조합 미검수), 최종 프리셋 구성, Same에 따른 시간 변화, 기술 22 PASS를 기록했다. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md#11-사용자-검수-결과와-최종-프리셋)
+
+## 2026-12-04 · CLAUDE-V12 즉시 작렬·순간 감속 후보
+
+LOCAL_ONLY. 사용자 구현 지시, Claude·Codex 분석 비교(감속 근거와 Variation 근거는 Codex 쪽으로 정정), 세 시계 구조, 중심 교차 파열, 후행 균열망, 후보 A~E와 시간·형태 비교, 기술 21 PASS, 중심 점유 측정, 실패 3건을 기록했다. 사용자 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md)
+
+## 2026-12-04 · V12 사용자 정정 반영
+
+300ms 지연 폭발 철회, 타격 즉시 흑섬 + 약 150~300ms 세상 감속, 완전 정지·표시 정지 60ms 제외를 기록했다. 균열망 "수축" 판정을 별도 층으로 정정하고, 67ms 형태 유지와 전체 정지를 구분했다. P1~P4는 Codex 비교 전까지 보류. [정정](../SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md#9-2026-12-04-사용자-정정과-추가-판독)
+
+## 2026-12-04 · V12 중심 응집·방출 순서 재분석
+
+LOCAL_ONLY, 분석만 했다. 사용자 가설 3개의 판정, 새 레퍼런스 흑섬 3회의 단계별 프레임, 평타 공용 층과의 분리, 원인 재순위, 제한 변형 권장, 다음 후보 P1~P4를 기록했다. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md)
+
+## 2026-12-04 · CLAUDE-V11 속 빈 느낌 원인 분석
+
+LOCAL_ONLY. 사용자 결정(미세 주력 유지, 지연 300ms), 레퍼런스와 V9의 면적·중심·유지 시간 측정, 원인 우선순위, 후보 A~E, 실패 5건을 기록했다. 기술 21 PASS / 0 FAIL, 사용자 시각 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V11_HOLLOW_ANALYSIS.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · CLAUDE-V10 Delayed Impact
+
+LOCAL_ONLY. 사용자의 지연 폭발 아이디어 원문, Timing QA가 체감되지 않은 원인, 레퍼런스의 적중·폭발 간격, 후보 A~F, 패링·전투 영향, 파열 재분석을 기록했다. 기술 21 PASS / 0 FAIL, 사용자 시각·청취 검수 대기. [보고서](../SHIBUYA_BLACK_FLASH_CLAUDE_V10_DELAYED_IMPACT_REVIEW.md) · [현재 작업](../active/CURRENT_TASK.md#현재-상태)
+
 ## 2026-12-04 · V9 Timing 직접 검수와 후속 방향
 
 기술 검증 통과와 사용자 시각 검수 불합격을 기록했다. 기존 V9 대비 타격감·타이밍 개선을 체감하기 어려웠고 V9의 검붉은 파열 표현도 다시 아쉬웠다는 사용자 피드백을 보존했다. 다음은 Claude Code가 `jjk-vfx-craft`를 활용하는 독립 재분석과 구현이다. 사용자가 문서·에이전트 설정 64개 체크포인트를 승인했다. [직접 검수 원문](../SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#2026-12-04-사용자-직접-검수) · [현재 작업](../active/CURRENT_TASK.md#현재-상태) · [저장 범위](../handoffs/JJK_KNOWLEDGE_SYSTEM_V2_CHECKPOINT.md)
@@ -98,6 +142,9 @@ LOCAL_ONLY. Codex의 연속 모션과 Claude의 굵은 실루엣·화면 충격�
 - `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V7_REVIEW.md`
 - `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V8_REVIEW.md`
 - `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V9_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V10_DELAYED_IMPACT_REVIEW.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V11_HOLLOW_ANALYSIS.md`
+- `docs/SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md`
 
 ## 2026-11-29 · AI 임시 작업 파일 원칙
 

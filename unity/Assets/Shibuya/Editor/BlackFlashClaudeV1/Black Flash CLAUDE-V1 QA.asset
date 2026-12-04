@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74b8160de9b9fc047aecd0b20320fa2c, type: 3}
+  m_Name: Black Flash CLAUDE-V1 QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashClaudeProfile
+  maskShader: {fileID: 4800000, guid: 6c35c82b4feed974791b93eff38095e7, type: 3}
+  compositeShader: {fileID: 4800000, guid: 9f2d1255905363c4ea0dba7f581b33a8, type: 3}
+  overallScale: 1
+  poseStep: 0.033333335
+  crackleJitter: 0.14
+  crackleRotation: 4
+  thicknessRatio: 0.5
+  thornSets:
+  - role: "\uCCAB \uD3ED\uBC1C \xB7 \uD0C0\uACA9\uC810\uC744 \uAD00\uD1B5\uD558\uB294
+      \uB300\uD615 \uAC00\uC2DC"
+    enabled: 1
+    seed: 11
+    count: 8
+    ignite: 0
+    growTime: 0.067
+    holdUntil: 0.22
+    retractEnd: 0.32
+    initialLength: 0.5
+    baseAngle: 28
+    angleJitter: 12
+    lengthMin: 4
+    lengthMax: 7.5
+    shortSideRatio: 0.55
+    widthMax: 0.42
+    passOffset: 0.38
+    depthSpread: 1.2
+    tilt: 26
+    barbs: 2
+    center: {x: 0, y: 0}
+    negativeFlash: 0
+    dominant: 2
+    dominantSpread: 72
+    secondaryScale: 0.62
+    bodyPosition: 0.42
+  - role: "\uC7AC\uC810\uD654 \xB7 \uB2E4\uB978 \uBC29\uD5A5\uACFC \uAE4A\uC774\uC758
+      \uAC00\uC2DC"
+    enabled: 1
+    seed: 23
+    count: 4
+    ignite: 0.22
+    growTime: 0.04
+    holdUntil: 0.34
+    retractEnd: 0.44
+    initialLength: 0.5
+    baseAngle: 74
+    angleJitter: 12
+    lengthMin: 3
+    lengthMax: 5.6
+    shortSideRatio: 0.55
+    widthMax: 0.3
+    passOffset: 0.45
+    depthSpread: 1.6
+    tilt: 34
+    barbs: 2
+    center: {x: 0.12, y: 0.08}
+    negativeFlash: 1
+    dominant: 1
+    dominantSpread: 72
+    secondaryScale: 0.6
+    bodyPosition: 0.55
+  - role: "\uC794\uD30C\uC5F4 \xB7 \uC9E7\uACE0 \uAC00\uB294 \uD6C4\uD589 \uAC00\uC2DC"
+    enabled: 1
+    seed: 37
+    count: 3
+    ignite: 0.37
+    growTime: 0.033
+    holdUntil: 0.45
+    retractEnd: 0.53
+    initialLength: 0.6
+    baseAngle: -15
+    angleJitter: 12
+    lengthMin: 1.8
+    lengthMax: 3.4
+    shortSideRatio: 0.55
+    widthMax: 0.17
+    passOffset: 0.5
+    depthSpread: 1.8
+    tilt: 40
+    barbs: 1
+    center: {x: -0.15, y: 0.12}
+    negativeFlash: 0
+    dominant: 0
+    dominantSpread: 72
+    secondaryScale: 0.55
+    bodyPosition: 0.6
+  chipsEnabled: 1
+  chipCount: 44
+  chipRadius: 0.65
+  chipSizeMin: 0.07
+  chipSizeMax: 0.24
+  chipHoldUntil: 0.24
+  chipEjectEnd: 0.66
+  chipEjectDistance: 2.8
+  orbsEnabled: 1
+  orbCount: 9
+  orbRadiusMin: 0.05
+  orbRadiusMax: 0.17
+  orbSpawnRadius: 0.55
+  orbAppearEnd: 0.28
+  orbDrift: 1.4
+  orbLife: 0.9
+  blackColor: {r: 0.015, g: 0, b: 0.008, a: 1}
+  rimColor: {r: 1.25, g: 0.05, b: 0.08, a: 1}
+  rimWidth: 2.2
+  glowColor: {r: 1, g: 0.02, b: 0.05, a: 1}
+  glowRadius: 22
+  glowStrength: 1.8
+  negativeDuration: 0.1
+  reignitionNegative: 1
+  reignitionNegativeDuration: 0.033333335
+  redGrade: 0.85
+  redGradeEnd: 0.5
+  radialBlur: 0.08
+  radialBlurEnd: 0.36

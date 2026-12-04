@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f5583137c1773d44856592ecf87df4c, type: 3}
+  m_Name: BlackFlashDirectional QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashDirectionalProfile
+  control: {fileID: 11400000, guid: 8d06d69a4a02e424dbdd0db025dd78a2, type: 2}
+  maskedPrimary: {fileID: 919132149155446097, guid: 877f39e7fb2d1ab4997d8590a8de9206, type: 3}
+  secondaryModel: {fileID: 919132149155446097, guid: 1a7caadcbeeb40745a9d93ccc74605a6, type: 3}
+  directionalShader: {fileID: 4800000, guid: 0182cbb8ddcdb9241a9c54ec527ad67b, type: 3}
+  outerStart: 0.065
+  outerDuration: 0.125
+  coreDelay: 0.115
+  coreDuration: 0.065
+  end: 0.34
+  outerCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  coreCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  noise: 0.08
+  tip: 0.65
+  width: 0.9
+  segments: 0.9
+  longStrokeStart: 0.075
+  longStrokeDuration: 0.195
+  longStrokeParts: 01000000050000000600000007000000
+  sparkLife: 1
+  sparkTravel: 1
+  secondaryBirth:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.2
+      value: 0.78
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  secondary:
+  - start: 0.022
+    peak: 0.049
+    tear: 0.048
+    outer: 0.068
+    core: 0.105
+    end: 0.16
+    offset: {x: -0.3, y: 0.15, z: 0.55}
+    travel: {x: -0.35, y: 0.2, z: 0.35}
+    rotation: {x: 10, y: -18, z: 15}
+    size: 0.95
+  - start: 0.037
+    peak: 0.063
+    tear: 0.067
+    outer: 0.085
+    core: 0.126
+    end: 0.185
+    offset: {x: 0.28, y: -0.2, z: -0.58}
+    travel: {x: 0.36, y: -0.12, z: -0.25}
+    rotation: {x: -15, y: 28, z: -12}
+    size: 1.05

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84f5cd2646bfee0438ccb764b4ddd725, type: 3}
+  m_Name: BlackFlash Stroke Hybrid QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashStrokeProfile
+  model: {fileID: 919132149155446097, guid: 381649c68c9fe814ba6ba2ce7afd50da, type: 3}
+  control: {fileID: 11400000, guid: b7fa010a65e21da468cb67134f04933b, type: 2}
+  blackShader: {fileID: 4800000, guid: d3aa5eeff46f3d14898873569b61ccc3, type: 3}
+  redShader: {fileID: 4800000, guid: 0510605da9d4dff45bafa02c61f09d0f, type: 3}
+  size: 1
+  broadWidth: 1
+  thinLength: 1
+  motion: 1
+  dissolveSpeed: 1
+  centerEnabled: 1
+  centerSize: 1
+  centerEnd: 0.09
+  attachedStrength: 1.5
+  independentStrength: 1.5
+  edgeWidth: 0.1
+  roughness: 0.08
+  blackColor: {r: 0.002, g: 0.001, b: 0.003, a: 1}
+  redColor: {r: 3.5, g: 0.008, b: 0.016, a: 1}
+  strokes:
+  - start: 0
+    peak: 0.022
+    tear: 0.06
+    outer: 0.07
+    core: 0.12
+    end: 0.19
+    attached: 1
+    travel: {x: 0.5, y: 0.3, z: 0.1}
+    turn: {x: 0, y: 0, z: 0}
+  - start: 0.006
+    peak: 0.043
+    tear: 0.08
+    outer: 0.1
+    core: 0.16
+    end: 0.25
+    attached: 0.85
+    travel: {x: -0.4, y: -0.2, z: 0.2}
+    turn: {x: 0, y: 0, z: 0}
+  - start: 0.014
+    peak: 0.028
+    tear: 0.035
+    outer: 0.055
+    core: 0.09
+    end: 0.13
+    attached: 0
+    travel: {x: -0.3, y: 0.4, z: -0.2}
+    turn: {x: 0, y: 0, z: 0}
+  - start: 0.026
+    peak: 0.052
+    tear: 0.07
+    outer: 0.11
+    core: 0.17
+    end: 0.23
+    attached: 0.65
+    travel: {x: 0.2, y: -0.4, z: 0.3}
+    turn: {x: 0, y: 0, z: 0}
+  - start: 0.054
+    peak: 0.076
+    tear: 0.1
+    outer: 0.15
+    core: 0.23
+    end: 0.31
+    attached: 0
+    travel: {x: 0.2, y: 0.3, z: -0.45}
+    turn: {x: 0, y: 0, z: 0}
+  bolts:
+  - start: 0
+    grow: 0.018
+    end: 0.22
+    width: 0.035
+    motion: 0.13
+    travel: {x: 0.18, y: 0.1, z: 0.06}
+    points:
+    - {x: -0.02, y: 0.02, z: -0.1}
+    - {x: -0.55, y: 0.33, z: -0.22}
+    - {x: -0.83, y: 0.19, z: -0.34}
+    - {x: -1.24, y: 0.58, z: -0.5}
+    - {x: -1.75, y: 0.66, z: -0.35}
+  - start: 0.105
+    grow: 0.022
+    end: 0.37
+    width: 0.04
+    motion: 0.13
+    travel: {x: 0.25, y: 0.18, z: 0.2}
+    points:
+    - {x: 0.02, y: -0.03, z: 0.08}
+    - {x: 0.46, y: 0.18, z: 0.3}
+    - {x: 0.57, y: 0.47, z: 0.4}
+    - {x: 0.96, y: 0.41, z: 0.67}
+    - {x: 1.51, y: 0.95, z: 0.85}

@@ -1,5 +1,23 @@
 # 흑섬 VFX 현황
 
+2026-12-04 · **외형 연구 종료. 승인 조합 = CLAUDE-V12 최종 프리셋 + Impact Frame D3** (67ms · 150ms · Same · Stagger · 연결 윤곽 OFF). 외형·QA 연출 범위 USER VERIFIED(2026-12-05 체크포인트에 저장). 실전은 REV1이며 통합·SFX·최적화·런타임 검증은 미완료다. 아래 항목은 연구 이력이다. [잠금 문서](../../locked/USER_VERIFIED_SETTINGS.md)
+
+2026-12-04 · **마무리 후보 = V12 최종 프리셋 + Impact Frame D3 / 사용자 검수 대기**. 본체는 바꾸지 않았고 컷 직후 연결 윤곽은 선택 항목(기본 끔)이다. 사용자의 "본체는 충분히 좋아졌다"는 방향 평가이며 이 조합의 승인은 아니다. [근거](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#11-d3-마무리-후보)
+
+2026-12-04 · **Impact Frame D2 / 검수 완료(공격자 검은 면 개선 요청)**. 점무늬 없는 선·명암 흑백, 67ms. 흑섬 본체와 V1 후보는 그대로다. 연속 두 번째 컷의 회색 비침과 공격자 실루엣화가 남은 판단이다. [근거](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#10-d2-후속)
+
+2026-12-04 · **Impact Frame V1 / 사용자 검수 대기**. V12 최종 프리셋의 흰 반전 화면 대신 적중 장면을 실제 시간 50ms 동안 만화풍 흑백 컷(D)으로 보여 주고, 끝나면 곧바로 검붉은 적색 단계로 넘어간다. 파열 시간표는 그대로다. 백색 개선·실루엣·선택 색상 후보와 비교한다. [근거](../../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md)
+
+2026-12-04 · **CLAUDE-V12 최종 프리셋 / 최종 조합 검수 대기** (E + 감속 150ms + VFX Same + Stagger). 사용자의 개별 설정 선택을 묶었으며 USER VERIFIED가 아니다. Same은 접촉 흰 화면까지 약 33→100ms로 늘린다. [근거](../../SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md#11-사용자-검수-결과와-최종-프리셋)
+
+2026-12-04 · 독립 후보 **CLAUDE-V12 즉시 작렬·순간 감속 / 사용자 검수 대기**. 적중과 동시에 VFX·피해 표시·소리가 시작된다. 자세만 200ms 동안 최저 0.28배로 감속하고 멈추지 않는다. 중심은 깊이가 다른 중형 파열의 교차와 붉은 틈으로 만들었다. 후행 균열망은 피격자를 따라가고 미세 주력은 타격점에 남는다. 측면·사선에서는 중심이 채워지지만 게임 카메라에서는 공격자에 가려 차이가 작다. [보고서](../../SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md) · [검수 방법](../../SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md#7-검수-방법)
+
+2026-12-04 · V12 재분석: 같은 게임의 흑섬은 흰 화면 → 첫 프레임 최대 → 감쇠 → 바깥 획이 제자리에서 사라진 뒤 **맞은 몸 위에 별도 균열망(2프레임 고정, 수축 아님)** → 잔류 순서다. 사용자는 300ms 지연 폭발을 철회하고 타격 즉시 흑섬 + 약 150~300ms 세상 감속(완전 정지 제외)으로 정했다. [정정](../../SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md#9-2026-12-04-사용자-정정과-추가-판독) 빨간 실루엣·흰 가시·흑백 먹물 튐은 평타에도 있는 공용 적중 층이다. [보고서](../../SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md)
+
+2026-12-04 · 독립 후보 **CLAUDE-V11 원인 분석 / 사용자 검수 대기**. 사용자는 미세 주력 유지와 지연 기본 300ms를 정했고, 본체에는 “속이 빈 느낌”이 남았다고 했다. Claude 분석의 1순위는 유지 시간, 2순위는 타격점 중심의 빈자리다. [보고서](../../SHIBUYA_BLACK_FLASH_CLAUDE_V11_HOLLOW_ANALYSIS.md)
+
+2026-12-04 · 독립 후보 **CLAUDE-V10 Delayed Impact / 사용자 검수 대기**. V9 외형을 유지하고 적중과 폭발 사이에 150·300·500ms 정적을 둔다. 데미지 표시, 흑섬 소리, V9 시작, 피격 반응은 폭발 시각 하나를 함께 쓴다. 파열 외형은 이번에 바꾸지 않았다. [보고서](../../SHIBUYA_BLACK_FLASH_CLAUDE_V10_DELAYED_IMPACT_REVIEW.md)
+
 2026-12-04 · **V9 Timing QA 사용자 시각 검수 불합격**. 기술 검증은 통과했다. 사용자는 기존 V9 대비 타격감·타이밍 개선을 체감하기 어려웠고 V9의 검붉은 파열에도 다시 아쉬움을 느꼈다. C의 65ms 접촉 자세 유지와 약 1초 잔류는 비교용 기록이다. 실제 전투는 REV1을 사용한다. 다음은 Claude Code에서 `/jjk-vfx-craft`를 사용하는 독립 재분석 및 구현이다. [사용자 원문](../../SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#2026-12-04-사용자-직접-검수) · [현재 상태와 검증 범위](../../active/CURRENT_TASK.md#현재-상태)
 
 2026-11-29 KST · CURRENT / 흑섬 PASS4H. 실제 전투는 REV1이다. 아래 레이어 상태는 독립 연구·Editor QA에 적용된다. [저장 체크포인트](../../SHIBUYA_PASS4H_WIP_CHECKPOINT.md) · [REV1 보고서](../../SHIBUYA_PASS4H0_VISUAL_REV1_REVIEW.md)

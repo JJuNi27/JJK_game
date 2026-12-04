@@ -1,5 +1,53 @@
 # 사용자 검증 완료 설정 — 명시적 요청 없이는 변경 금지
 
+## 흑섬 VFX 외형·QA 연출 — LOCAL USER VERIFIED (2026-12-04)
+
+**USER VERIFIED.** 승인 시점에는 로컬 미커밋(기준 HEAD `82dccc8`)이었고 2026-12-05 체크포인트로 저장했다. 사용자가 최종 검수를 마치고 흑섬 VFX 외형 연구를 공식 종료했다.
+
+사용자 검수 결과: 임팩트 프레임 **D3 선택**, 연결 윤곽 **차이 체감 없음 → 기본 OFF 유지**, 전체 완성도 **만족**. 원문: "여기서 끝내자 이제"
+
+**승인 범위는 외형과 QA 연출뿐이다.** 승인 대상은 `CLAUDE-V12 최종 프리셋 + Impact Frame D3`를 임팩트 프레임 QA 설정과 함께 보여 준 조합이다.
+
+### 확정 설정 (세 에셋이 함께 있어야 승인 화면이 된다)
+
+1. `unity/Assets/Shibuya/Editor/BlackFlashClaudeV12/흑섬 CLAUDE-V12 최종 프리셋.asset` — 순간 감속 **150ms**(최저 0.28배, 진입 16ms, 복귀 비율 .55), VFX 추종 **Same**(1), 그림 교체 **Stagger**, 그림 유지 67ms, 중심 파열 6개(수명 .17초, 방출 .32m, 압력광 .5), 재점화 5, 균열망 7선(등장 .09초, 유지 .24초), 미세 주력(크기 .36, 간격 .08초, 끝 .95초).
+2. `unity/Assets/Shibuya/Editor/BlackFlashImpactFrameV1/임팩트 프레임 D3 선 중심.asset` — **D3**, **67ms**(실제 시간), 세기 1, 재질 반영 .2, 피격자 광원 -62°/높이 36°, 공격자 광원 -45°, 공격자 그림자 경계 .3, 피격자 .9, 외곽 그림자 .14m, 공격자 윤곽 2.2배, 윤곽 2.2px, 내부 선 .8, 배경 단순화 .4, 집중선 .1, 접촉점 세기 1·크기 .42m, 연속 간격 .7초·세기 1.0·시간 0.67배(두 번째 45ms), **연결 윤곽 OFF**(유지 시간 0).
+3. `unity/Assets/Shibuya/Editor/BlackFlashImpactFrameV1/흑섬 임팩트 프레임 QA.asset` — 접촉 광구 배율 **.35**, 접촉 광구 크기 배율 **.7**, 컷 직후 적색 세계 바로 표시 **켬**.
+
+V12 최종 프리셋만 쓰면 약 100ms의 접촉 흰 화면이 나온다. 승인한 조합에는 그 화면이 없다(전체 흰 화면은 D3 컷뿐). 고죠 교복이 D3에서 흰색으로 반전되는 것은 D3 선택에 포함해 수용한 것으로 기록하며, 별도 언급은 없었다.
+
+### 기준 해시 (2026-12-04 로컬 작업 파일, Git 줄바꿈 변환 시 달라질 수 있음)
+
+| 파일 | SHA-256 |
+|---|---|
+| V12 최종 프리셋.asset | `4434d2c3da4e358e029382c8095ec527298c81824f8113ca9786c0a40f39a94d` |
+| D3 선 중심.asset | `5d4c9ac8da2b74ee14e3405f5e7a0794f7f38ca8198bf57754c04d112e0cd92c` |
+| 임팩트 프레임 QA.asset | `b81c498386ef9e394dfcfdcbd69412b4745f164380b21e3c9dedfcbc77132882` |
+| ImpactFrame.shader | `79266c3c3cf9f3d6838037db3352a3c7861d9d25bb1c8746afea25be67f69a74` |
+| ImpactFrameRenderer.cs | `59554417d2b492d1ab56fe1624fd90a39ef1753a1d27c8fff9693be595ac0a17` |
+| ImpactFrameProfile.cs | `7bd916f48b42f82e3ad03d4ed517cb42ed4afd88445324e8dcf402ae89823da7` |
+
+### Git 줄바꿈 변환과 해시 (2026-12-05 점검, `core.autocrlf=true`, `.gitattributes` 없음)
+
+위 SHA-256은 **이 PC의 작업 파일** 값이며 12-05 재계산에서 6개 모두 일치했다. 커밋 뒤 내용 동일성은 플랫폼과 무관한 **Git blob ID**로 확인한다(`git rev-parse <커밋>:<경로>`).
+
+| 파일 | 현재 줄바꿈 | Git blob ID (LF 저장) | Windows `autocrlf=true`로 새로 받을 때의 SHA-256 | LF 환경 SHA-256 |
+|---|---|---|---|---|
+| V12 최종 프리셋.asset | LF | `cbc7d97119d0d1fa6276463e6173d9c6ad26a370` | `3494f960c0c21300a4b9d1cecfdc65957659f4a3391bb29bd6e5c847e85d50cb` (달라짐) | 위 표와 같음 |
+| D3 선 중심.asset | LF | `bf6158821ce31074ff0095b0218fea1fd150cd87` | `4528e3c1233d46a1db6c76bc214d2cffcef21463d257a1bfe7ea498b41d894c9` (달라짐) | 위 표와 같음 |
+| 임팩트 프레임 QA.asset | LF | `c63924db044184eb44f697bede653bf71f9f7197` | `ab0a5c686b7b0dd5c14a71eb59203d94bea26967ddc8faf95e82f3a45dc26f00` (달라짐) | 위 표와 같음 |
+| ImpactFrame.shader | CRLF | `23c15f7fd732fe9149dc835dee32e0d1dbf7de44` | 위 표와 같음 | `e4ded9d86b4e169c93345595dcc1d7892cc5e4afacfd2b9d0fad6be2b9d0e467` (달라짐) |
+| ImpactFrameRenderer.cs | LF | `0173897d4320e98a60c4b6b011edcaed04e25ee7` | `d3ef15f51191d1170ee6aa74aeed0738b3dfaf6bd2d95238d5a7c4efa04c47eb` (달라짐) | 위 표와 같음 |
+| ImpactFrameProfile.cs | CRLF | `33f370f4d25ad8afdd6148716ae959f495b5a2f4` | 위 표와 같음 | `ff3b19f86185d65b02985e724f8ba6100f866649abe59cd55da8f33de776489d` (달라짐) |
+
+해시가 달라도 blob ID가 같으면 줄바꿈 차이다. 승인 값은 변하지 않는다.
+
+### 승인하지 않은 것 (별도 미완료 작업)
+
+실제 전투 통합(전투는 REV1 유지), 전용 SFX(현재는 임시 합성음), GPU 시간·메모리 최적화(2배 해상도 합성), 런타임 검증, 실제 전투 카메라·애니메이션, 알파 클립 재질, 광과민 안전성(연속 두 번째 컷도 세기 1.0). 아래 PASS4G 절의 "흑섬 VFX … 승인하지 않았다"는 당시 기록으로 남긴다. 이번 승인은 그중 **QA 외형·연출만** 대체하며 전투에서의 사용 승인은 아니다.
+
+근거: [D3 검수 기록](../SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#12-최종-사용자-검수와-종료) · 영상(로컬) `unity/Logs/ShibuyaPass4HImpactFrameV1/20261204/run-09-d3/`
+
 ## PASS4G.0~4G.3 및 숫자 누락 수정 — USER VERIFIED / MVP 수준 (2026-10-31)
 
 사용자가 Unity Play Mode에서 직접 확인하고 다음 핵심 기능을 MVP 수준으로 승인했다.

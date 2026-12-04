@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2ca36b6d57545448b842c539dd3740b, type: 3}
+  m_Name: BlackFlashCoupled QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashCoupledProfile
+  model: {fileID: 919132149155446097, guid: 73255df5022a24b458aa07b38741c740, type: 3}
+  oldEM: {fileID: 11400000, guid: 9257d602524d62342ace1d6c28874916, type: 2}
+  context: {fileID: 11400000, guid: cf28cdf0ee262e949842a6764d578cdf, type: 2}
+  blackShader: {fileID: 4800000, guid: 7bb311d07b6242746bea6e1012864fe6, type: 3}
+  edgeShader: {fileID: 4800000, guid: d9c19fd810d0bb248902ef044a9284e9, type: 3}
+  size: 1
+  flowWidth: 1
+  strokeLength: 1
+  depth: 1
+  birthSpeed: 1
+  flutter: 0.16
+  flutterRate: 47
+  peak: 0.04
+  tearStart: 0.045
+  outerStart: 0.075
+  outerDuration: 0.16
+  coreDelay: 0.105
+  coreDuration: 0.075
+  life: 0.32
+  noise: 0.045
+  crack: 0.024
+  blackColor: {r: 0.002, g: 0.001, b: 0.003, a: 1}
+  redColor: {r: 3.5, g: 0.006, b: 0.02, a: 1}
+  edgeWidth: 0.065
+  brightness: 1.4
+  irregularity: 0.75
+  coverage: 1
+  rim: 0.1
+  arcCount: 2
+  arcLength: 1
+  arcFlutter: 0.16
+  arcFlicker: 0.55
+  arcDelay: 0.016
+  arcTail: 0.035
+  birth:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.15
+      value: 0.65
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.97
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  parts:
+  - role: 0
+    delay: 0
+    duration: 0.95
+    phase: 1
+    direction: {x: 0.18, y: 0.12, z: 0.06}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 0
+    delay: 0.004
+    duration: 1.1
+    phase: 3
+    direction: {x: -0.15, y: -0.08, z: 0.1}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 0
+    delay: 0.008
+    duration: 1
+    phase: 5
+    direction: {x: -0.08, y: -0.15, z: -0.18}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 1
+    delay: 0.006
+    duration: 0.8
+    phase: 7
+    direction: {x: 0.25, y: 0.32, z: -0.16}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 1
+    delay: 0.012
+    duration: 1.2
+    phase: 9
+    direction: {x: -0.32, y: -0.15, z: 0.28}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 2
+    delay: 0.015
+    duration: 0.7
+    phase: 11
+    direction: {x: 0.85, y: 0.5, z: 0.35}
+    angles: {x: 0, y: 0, z: 0}
+  - role: 2
+    delay: 0.022
+    duration: 0.9
+    phase: 13
+    direction: {x: -0.7, y: 0.35, z: 0.45}
+    angles: {x: 0, y: 0, z: 0}

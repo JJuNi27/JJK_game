@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1c4f6302e595644889b4f67b18ac99, type: 3}
+  m_Name: BlackFlash Paired QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashPairedProfile
+  model: {fileID: 919132149155446097, guid: d80fcf5ecedf9094f865623ac73e6471, type: 3}
+  control: {fileID: 11400000, guid: 24f21b67f3dfd7148958c9fbcc5ca079, type: 2}
+  surfaceShader: {fileID: 4800000, guid: 18e35abc2404a0f4191078bccd0c408d, type: 3}
+  contourShader: {fileID: 4800000, guid: fa12f5519366f5c42bd17ddc74a5cb5c, type: 3}
+  size: 1
+  rimWidth: 2.7
+  rimBrightness: 1.35
+  rimIrregularity: 0.45
+  overlapRim: 0.4
+  tearStrength: 1
+  blackColor: {r: 0.002, g: 0.001, b: 0.003, a: 1}
+  redColor: {r: 1, g: 0.003, b: 0.016, a: 1}
+  discharge: 0
+  dischargeStrength: 0.4
+  pairs:
+  - start: 0
+    peak: 0.022
+    tear: 0.055
+    erode: 0.085
+    end: 0.225
+    scale: {x: 1, y: 1, z: 1}
+    turn: {x: 9, y: -18, z: 12}
+    travel: {x: 0.38, y: 0.2, z: 0.12}
+  - start: 0.007
+    peak: 0.035
+    tear: 0.085
+    erode: 0.12
+    end: 0.28
+    scale: {x: 1, y: 1, z: 1}
+    turn: {x: -12, y: 18, z: -17}
+    travel: {x: -0.22, y: -0.16, z: -0.19}
+  - start: 0.016
+    peak: 0.032
+    tear: 0.05
+    erode: 0.07
+    end: 0.165
+    scale: {x: 1, y: 1, z: 1}
+    turn: {x: 22, y: -9, z: 14}
+    travel: {x: -0.24, y: 0.29, z: 0.15}
+  - start: 0.028
+    peak: 0.054
+    tear: 0.09
+    erode: 0.12
+    end: 0.255
+    scale: {x: 1, y: 1, z: 1}
+    turn: {x: -18, y: 26, z: -8}
+    travel: {x: 0.21, y: -0.3, z: 0.28}
+  - start: 0.049
+    peak: 0.071
+    tear: 0.12
+    erode: 0.17
+    end: 0.33
+    scale: {x: 1, y: 1, z: 1}
+    turn: {x: 16, y: -25, z: 11}
+    travel: {x: 0.16, y: 0.24, z: -0.39}

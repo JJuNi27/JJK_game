@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9da8713fbd1aaa84ebeb820ef69aa502, type: 3}
+  m_Name: BlackFlash Cohesion QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashCohesionProfile
+  current: {fileID: 11400000, guid: 71a018f5c41ef374e805fc454579ccc2, type: 2}
+  connectedMask: {fileID: 4800000, guid: b9145eb31347e934bb87ebcb02422d1a, type: 3}
+  compositeShader: {fileID: 4800000, guid: 23b5408c08ee3194f81cd66104fa07e0, type: 3}
+  longRoles: 0000000000000000010000000100000001000000
+  cores:
+  - role: "\uD0C0\uACA9\uC810\u2192\uC88C\uC0C1 \uBC29\uCD9C\uC758 \uC5F0\uACB0\uADFC"
+    enabled: 1
+    parentLong: 0
+    start: 0.012
+    rise: 0.008
+    holdUntil: 0.058
+    reformUntil: 0.08
+    end: 0.155
+    thickness: 0.045
+    knots:
+    - initial: {x: -0.04, y: 0.04, z: -0.24}
+      reformed: {x: -0.04, y: 0.04, z: -0.24}
+      width: 0.035
+      roll: 0
+    - initial: {x: -0.22, y: 0.18, z: -0.4}
+      reformed: {x: -0.18, y: 0.24000001, z: -0.4}
+      width: 0.07
+      roll: 0
+    - initial: {x: -0.12, y: 0.38, z: -0.55}
+      reformed: {x: -0.19, y: 0.35, z: -0.55}
+      width: 0.035
+      roll: 0
+    - initial: {x: -0.54, y: 0.53, z: -0.64}
+      reformed: {x: -0.54, y: 0.53, z: -0.64}
+      width: 0.035
+      roll: 0
+  - role: "\uB4A4\uCE35\uC758 \uC9E7\uC740 \uAD50\uCC28 \uD30C\uC5F4"
+    enabled: 1
+    parentLong: -1
+    start: 0.019
+    rise: 0.008
+    holdUntil: 0.054
+    reformUntil: 0.076
+    end: 0.12
+    thickness: 0.045
+    knots:
+    - initial: {x: 0.08, y: -0.12, z: 0.75}
+      reformed: {x: 0.08, y: -0.12, z: 0.75}
+      width: 0.025
+      roll: 0
+    - initial: {x: 0.41, y: 0.12, z: 0.62}
+      reformed: {x: 0.31, y: 0.21000001, z: 0.72}
+      width: 0.065
+      roll: 0
+    - initial: {x: 0.15, y: 0.42, z: 0.94}
+      reformed: {x: 0.29000002, y: 0.36999997, z: 0.86}
+      width: 0.025
+      roll: 0
+    - initial: {x: -0.38, y: 0.65, z: 0.65}
+      reformed: {x: -0.22, y: 0.7, z: 0.65}
+      width: 0.002
+      roll: 0
+  - role: "\uD0C0\uACA9\uC810\u2192\uD558\uC6B0 \uBC29\uCD9C\uC758 \uC5F0\uACB0\uADFC"
+    enabled: 1
+    parentLong: 1
+    start: 0.035
+    rise: 0.008
+    holdUntil: 0.09
+    reformUntil: 0.115
+    end: 0.19
+    thickness: 0.045
+    knots:
+    - initial: {x: 0.08, y: -0.04, z: 0.12}
+      reformed: {x: 0.08, y: -0.04, z: 0.12}
+      width: 0.025
+      roll: 0
+    - initial: {x: 0.18, y: -0.31, z: 0.45}
+      reformed: {x: 0.15, y: -0.27, z: 0.45}
+      width: 0.07
+      roll: 0
+    - initial: {x: 0.38, y: -0.22, z: 0.61}
+      reformed: {x: 0.42, y: -0.26, z: 0.61}
+      width: 0.032
+      roll: 0
+    - initial: {x: 0.54, y: -0.6, z: 0.75}
+      reformed: {x: 0.54, y: -0.6, z: 0.75}
+      width: 0.025
+      roll: 0
+  - role: "\uC911\uC2EC \uB4A4\uD3B8\uC758 \uD6C4\uD589 \uC7AC\uC810\uD654"
+    enabled: 1
+    parentLong: -1
+    start: 0.104
+    rise: 0.008
+    holdUntil: 0.145
+    reformUntil: 0.17
+    end: 0.22
+    thickness: 0.045
+    knots:
+    - initial: {x: -0.16, y: 0.06, z: -0.4}
+      reformed: {x: -0.16, y: 0.06, z: -0.4}
+      width: 0.024
+      roll: 0
+    - initial: {x: 0.1, y: 0.25, z: -0.6}
+      reformed: {x: -0.009999998, y: 0.21000001, z: -0.54}
+      width: 0.065
+      roll: 0
+    - initial: {x: -0.25, y: 0.47, z: -0.45}
+      reformed: {x: -0.16, y: 0.5, z: -0.51}
+      width: 0.024
+      roll: 0
+    - initial: {x: 0.18, y: 0.6, z: -0.25}
+      reformed: {x: 0.040000007, y: 0.72, z: -0.25}
+      width: 0.002
+      roll: 0
+  maxActiveCore: 4
+  coreRadius: 0.85
+  coreWidth: 1
+  coreDepth: 1
+  outburstDuration: 0.038
+  outburstInitialLength: 0.42
+  dynamicStagger: 0.008
+  reignitionTravel: 0.28
+  inspectionMargin: 1.55

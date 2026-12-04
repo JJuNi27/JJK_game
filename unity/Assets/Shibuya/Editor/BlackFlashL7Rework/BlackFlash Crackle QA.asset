@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c551b4c514fcbc49a0b8cc0c68d3e30, type: 3}
+  m_Name: BlackFlash Crackle QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashCrackleProfile
+  baseline: {fileID: 11400000, guid: 039bb268bd55af741b3e36540172242f, type: 2}
+  oldL7: {fileID: 11400000, guid: 02f1bb19d17948640815bb7fa56f293b, type: 2}
+  maskShader: {fileID: 4800000, guid: 13130ca681427e044960032ce46c63be, type: 3}
+  compositeShader: {fileID: 4800000, guid: e7409c5d5808cd14bbcd7f2547f27185, type: 3}
+  seed: 417701
+  depthStrength: 1
+  depthMotion:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  breakDuration: 0.024
+  fadeDuration: 0.024
+  separatedRimDistance: 0.45
+  rimWidthScale: 0.9
+  rimBrightnessScale: 1
+  glowRadiusScale: 0.85
+  glowStrengthScale: 0.85
+  inspectionMargin: 1.35
+  tracks:
+  - role: "A \xB7 \uC88C\uC0C1 \uC0AC\uC120 \uC810\uD654 / \uB05D\uBD80\uBD84 \uC808\uB2E8"
+    enabled: 1
+    start: 0.028
+    rise: 0.008
+    holdUntil: 0.071
+    reformUntil: 0.093
+    cutAt: 0.085
+    end: 0.153
+    cutIndex: 3
+    breakTravel: {x: -0.32, y: 0.25, z: 0.06}
+    thickness: 0.055
+    depthLane: -0.7
+    depthTravel: -0.9
+    knots:
+    - initial: {x: -0.54, y: 0.53, z: 0.06}
+      reformed: {x: -0.54, y: 0.53, z: 0.06}
+      width: 0.035
+      roll: 0
+    - initial: {x: -0.95, y: 0.82, z: 0.02}
+      reformed: {x: -0.87, y: 0.94, z: 0.04}
+      width: 0.15
+      roll: 0
+    - initial: {x: -1.38, y: 1.03, z: 0.08}
+      reformed: {x: -1.56, y: 1.3299999, z: 0.16}
+      width: 0.075
+      roll: 0
+    - initial: {x: -1.82, y: 1.58, z: 0.02}
+      reformed: {x: -1.94, y: 1.9300001, z: -0.06}
+      width: 0.23
+      roll: 0
+    - initial: {x: -2.15, y: 1.67, z: 0.16}
+      reformed: {x: -2.5100002, y: 1.6999999, z: 0.22}
+      width: 0.08
+      roll: 0
+    - initial: {x: -2.55, y: 2.34, z: 0.12}
+      reformed: {x: -3.01, y: 2.21, z: 0.16}
+      width: 0.11
+      roll: 0
+    - initial: {x: -3.25, y: 2.76, z: 0.02}
+      reformed: {x: -3.8, y: 2.38, z: 0.099999994}
+      width: 0.002
+      roll: 0
+  - role: "A \xB7 \uD558\uC6B0 \uC720\uC9C0 \uD68D / \uB2E4\uB978 \uC2DC\uAC01 \uC808\uB2E8"
+    enabled: 1
+    start: 0.052
+    rise: 0.008
+    holdUntil: 0.099
+    reformUntil: 0.122
+    cutAt: 0.132
+    end: 0.187
+    cutIndex: 2
+    breakTravel: {x: 0.22, y: -0.26, z: -0.04}
+    thickness: 0.045
+    depthLane: 0.65
+    depthTravel: 0.6
+    knots:
+    - initial: {x: 0.54, y: -0.6, z: 0.1}
+      reformed: {x: 0.54, y: -0.6, z: 0.1}
+      width: 0.025
+      roll: 0
+    - initial: {x: 1.13, y: -1.03, z: 0.08}
+      reformed: {x: 1.17, y: -1.13, z: 0.12}
+      width: 0.17
+      roll: 0
+    - initial: {x: 1.48, y: -1.03, z: 0.12}
+      reformed: {x: 1.7, y: -0.87, z: 0.099999994}
+      width: 0.045
+      roll: 0
+    - initial: {x: 2.05, y: -1.56, z: 0.03}
+      reformed: {x: 2.3899999, y: -1.3199999, z: 0.06}
+      width: 0.12
+      roll: 0
+    - initial: {x: 2.42, y: -1.43, z: 0.05}
+      reformed: {x: 2.8400002, y: -1.01, z: 0.09}
+      width: 0.045
+      roll: 0
+    - initial: {x: 3.03, y: -1.95, z: 0.13}
+      reformed: {x: 3.54, y: -1.3600001, z: 0.099999994}
+      width: 0.002
+      roll: 0
+  - role: "B \xB7 \uC88C\uD558 \uC7AC\uC810\uD654 / \uD070 \uBC29\uD5A5 \uC804\uD658"
+    enabled: 1
+    start: 0.098
+    rise: 0.008
+    holdUntil: 0.143
+    reformUntil: 0.165
+    cutAt: 0.168
+    end: 0.229
+    cutIndex: 3
+    breakTravel: {x: -0.28, y: -0.17, z: 0.05}
+    thickness: 0.055
+    depthLane: 0.85
+    depthTravel: -1.65
+    knots:
+    - initial: {x: -0.75, y: -0.55, z: -0.08}
+      reformed: {x: -0.75, y: -0.55, z: -0.08}
+      width: 0.025
+      roll: 0
+    - initial: {x: -1.3, y: -0.76, z: -0.03}
+      reformed: {x: -1.3499999, y: -0.78999996, z: -0.01}
+      width: 0.2
+      roll: 0
+    - initial: {x: -1.6, y: -1.21, z: -0.12}
+      reformed: {x: -1.73, y: -1, z: -0.06999999}
+      width: 0.07
+      roll: 0
+    - initial: {x: -2.17, y: -1.22, z: -0.08}
+      reformed: {x: -2.3700001, y: -0.84000003, z: -0.06}
+      width: 0.24
+      roll: 0
+    - initial: {x: -2.53, y: -1.64, z: 0.03}
+      reformed: {x: -2.95, y: -1.3, z: -0.01}
+      width: 0.065
+      roll: 0
+    - initial: {x: -3.45, y: -1.76, z: -0.07}
+      reformed: {x: -3.95, y: -0.95, z: -0.05}
+      width: 0.002
+      roll: 0
+  - role: "C \xB7 \uC6B0\uC0C1 \uAC00\uB294 \uC794\uD30C\uC5F4"
+    enabled: 1
+    start: 0.163
+    rise: 0.008
+    holdUntil: 0.202
+    reformUntil: 0.222
+    cutAt: 0.226
+    end: 0.277
+    cutIndex: 2
+    breakTravel: {x: 0.27, y: 0.17, z: -0.05}
+    thickness: 0.032
+    depthLane: -0.8
+    depthTravel: 1.25
+    knots:
+    - initial: {x: 0.87, y: 0.36, z: 0.03}
+      reformed: {x: 0.87, y: 0.36, z: 0.03}
+      width: 0.016
+      roll: 0
+    - initial: {x: 1.37, y: 0.72, z: 0.06}
+      reformed: {x: 1.47, y: 0.64000005, z: 0.099999994}
+      width: 0.07
+      roll: 0
+    - initial: {x: 1.72, y: 0.68, z: -0.04}
+      reformed: {x: 1.88, y: 0.49, z: -0.02}
+      width: 0.028
+      roll: 0
+    - initial: {x: 2.18, y: 1.18, z: 0.05}
+      reformed: {x: 2.48, y: 0.97999996, z: 0.09}
+      width: 0.095
+      roll: 0
+    - initial: {x: 2.6, y: 1.23, z: 0.08}
+      reformed: {x: 3.01, y: 0.97, z: 0.04}
+      width: 0.035
+      roll: 0
+    - initial: {x: 3.59, y: 2.16, z: 0.02}
+      reformed: {x: 4.06, y: 1.5800002, z: 0.04}
+      width: 0.001
+      roll: 0
+  - role: "C \xB7 \uC9E7\uC740 \uD6C4\uD589 \uD68D"
+    enabled: 1
+    start: 0.191
+    rise: 0.008
+    holdUntil: 0.217
+    reformUntil: 0.234
+    cutAt: 0.239
+    end: 0.269
+    cutIndex: 1
+    breakTravel: {x: -0.16, y: -0.25, z: 0.06}
+    thickness: 0.025
+    depthLane: 0.55
+    depthTravel: 0.8
+    knots:
+    - initial: {x: 0.19, y: -0.93, z: 0.05}
+      reformed: {x: 0.19, y: -0.93, z: 0.05}
+      width: 0.018
+      roll: 0
+    - initial: {x: -0.06, y: -1.42, z: 0.03}
+      reformed: {x: -0.19, y: -1.38, z: 0.049999997}
+      width: 0.08
+      roll: 0
+    - initial: {x: 0.05, y: -1.73, z: -0.05}
+      reformed: {x: -0.18, y: -1.63, z: 0}
+      width: 0.023
+      roll: 0
+    - initial: {x: -0.44, y: -2.51, z: 0.03}
+      reformed: {x: -0.78, y: -2.2, z: 0}
+      width: 0.001
+      roll: 0

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 876c334a24d18254cae5f14d652d3358, type: 3}
+  m_Name: "\uD751\uC12C CLAUDE-V12 \uC989\uC2DC \uC791\uB82C QA"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashClaudeV12Profile
+  slow: 1
+  core: 1
+  network: 1
+  slowLength: 0.2
+  slowFloor: 0.28
+  slowAttack: 0.016
+  slowRecover: 0.55
+  effectFollow: 0
+  fragmentCount: 6
+  fragmentLength: 1
+  fragmentWidth: 1
+  coreFront: 0.16
+  coreLife: 0.17
+  emission: 0.32
+  holdMode: 0
+  drawingTime: 0.067
+  reigniteCount: 5
+  glare: 0.5
+  lineCount: 7
+  lineWidth: 1
+  lineMargin: 0.2
+  networkStart: 0.09
+  networkLife: 0.24
+  inherit: 1
+  anchorSpark: 1
+  sparkSize: 0.36
+  sparkGap: 0.08
+  sparkEnd: 0.95

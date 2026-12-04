@@ -1,0 +1,258 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 797d0fcd32650ae45a4529822125f5a6, type: 3}
+  m_Name: BlackFlashBurstPolish QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashBurstPolishProfile
+  source: {fileID: 11400000, guid: 4ace03fad9b19e349ace3fb7f6789ff0, type: 2}
+  fragmentModel: {fileID: 919132149155446097, guid: f0b24d750f9b25e4499dbb0a947eb8d2, type: 3}
+  tempoPeak: 0.038
+  tempoTear: 0.03
+  tempoBreakup: 0.11
+  tempoBirth:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.12
+      value: 0.63
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.45
+      value: 0.95
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  tempoDissolve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.25
+      value: 0.45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.55
+      value: 0.9
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  durationScales:
+  - 1
+  - 0.72
+  - 1.15
+  - 0.9
+  - 1.08
+  - 0.82
+  - 0.95
+  - 1.02
+  startDelays:
+  - 0
+  - 0.004
+  - 0.006
+  - 0.001
+  - 0.008
+  - 0.002
+  - 0.007
+  - 0.004
+  fragmentCount: 6
+  fragmentSize: 1.25
+  fragmentWidth: 1.4
+  travel:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.15
+      value: 0.45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.86
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  stretch:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.12
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.16
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.55
+      value: 0.8
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0.3
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  erosionStart: 0.38
+  strokes:
+  - bodyPart: 1
+    peakTarget: {x: 0.9, y: 1.05, z: 0.35}
+    direction: {x: 0.6, y: 0.72, z: 0.32}
+    rotation: {x: 12, y: 18, z: -12}
+    start: 0.018
+    life: 0.1
+    distance: 1.1
+    size: 0.85
+  - bodyPart: 0
+    peakTarget: {x: -1.1, y: 0.45, z: -0.1}
+    direction: {x: -0.9, y: 0.25, z: -0.18}
+    rotation: {x: -10, y: 15, z: 8}
+    start: 0.026
+    life: 0.08
+    distance: 1
+    size: 0.9
+  - bodyPart: 2
+    peakTarget: {x: -0.3, y: -0.68, z: 0.4}
+    direction: {x: -0.28, y: -0.91, z: 0.31}
+    rotation: {x: 18, y: -12, z: 15}
+    start: 0.043
+    life: 0.115
+    distance: 1.05
+    size: 0.8
+  - bodyPart: 3
+    peakTarget: {x: 0.1, y: 0.45, z: 0.9}
+    direction: {x: -0.12, y: 0.3, z: 0.94}
+    rotation: {x: 12, y: 20, z: -8}
+    start: 0.058
+    life: 0.09
+    distance: 1.1
+    size: 1
+  - bodyPart: 4
+    peakTarget: {x: -0.2, y: 0.12, z: -0.8}
+    direction: {x: -0.4, y: 0.6, z: -0.7}
+    rotation: {x: -10, y: 25, z: 10}
+    start: 0.07
+    life: 0.075
+    distance: 0.9
+    size: 0.9
+  - bodyPart: 2
+    peakTarget: {x: 0.55, y: -0.38, z: 0.3}
+    direction: {x: 0.82, y: -0.48, z: 0.28}
+    rotation: {x: 10, y: -15, z: -12}
+    start: 0.083
+    life: 0.1
+    distance: 1
+    size: 0.75

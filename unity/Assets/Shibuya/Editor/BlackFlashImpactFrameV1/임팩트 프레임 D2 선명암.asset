@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c09801ceaa9ee8488e1cd3271225ae1, type: 3}
+  m_Name: "\uC784\uD329\uD2B8 \uD504\uB808\uC784 D2 \uC120\uBA85\uC554"
+  m_EditorClassIdentifier: Assembly-CSharp::JJKGame.Presentation.ImpactFrameProfile
+  enabled: 1
+  style: 3
+  duration: 0.067
+  strength: 1
+  paper: 0.95
+  contrast: 2
+  toneLevels: 3
+  shadowThreshold: 0.53
+  detailKeep: 0.2
+  lightYaw: -62
+  lightHeight: 36
+  rimLight: 0.5
+  outlineStrength: 1
+  outlineWidth: 2.2
+  innerLines: 0.8
+  simplify: 0.7
+  focusLines: 0.1
+  contactStrength: 1
+  contactSize: 0.42
+  accent: 0
+  accentColor: {r: 0.62, g: 0.02, b: 0.05, a: 1}
+  roleContrast: 0.04
+  attackerLightYaw: -118
+  attackerRimWidth: 4.5
+  repeatWindow: 0.7
+  repeatStrength: 0.8
+  repeatDuration: 0.67
+  shader: {fileID: 4800000, guid: 7c7d2307101fc8f47b9a4c34ca14b639, type: 3}

@@ -2,6 +2,46 @@
 
 현재 재개 지점과 다음 후보는 [CURRENT_TASK의 현재 상태](active/CURRENT_TASK.md#현재-상태)에서 관리한다. [Wiki 인덱스](wiki/index.md)에서 관련 주제와 원본을 찾는다. 아래 섹션의 날짜·검증·다음 단계는 각 체크포인트 당시의 기록이다.
 
+## 2026-12-05 · 흑섬 최종 Git 체크포인트와 새 세션 준비
+
+사용자 승인으로 코드·에셋, 자체 제작 FBX, 문서, FBX 생성 스크립트 9개를 manifest 기준으로 저장한다(SHA는 Git 이력). 승인 범위는 흑섬 외형·QA 연출이며 실제 전투는 REV1이다. 미완료는 실전 통합, 전용 SFX, GPU 최적화, 런타임 검증, 광과민 검토다. 깨끗한 사본의 컴파일·렌더와 Unity 재검증은 하지 않았다. [체크포인트](handoffs/JJK_BLACK_FLASH_FINAL_CHECKPOINT.md) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · 흑섬 VFX 외형 연구 종료
+
+사용자 최종 검수 완료. `CLAUDE-V12 최종 프리셋 + Impact Frame D3`(67ms · 감속 150ms · Same · Stagger · 연결 윤곽 OFF)를 외형·QA 연출 범위 USER VERIFIED(LOCAL_ONLY)로 기록했다. 추가 후보·외형 수정은 하지 않는다. 실전 통합·전용 SFX·GPU 최적화·런타임 검증·광과민 검토는 미완료이며, Git에는 아직 저장하지 않았다. [잠금 문서](locked/USER_VERIFIED_SETTINGS.md) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · Impact Frame D3와 흑섬 마무리 후보
+
+LOCAL_ONLY. D2 검수(공격자 검은 면 개선 요청)를 반영한 D3(공격자 흰 선화·피격자 검은 면, 67ms). 흑섬 본체는 바꾸지 않았고 컷 직후 연결 윤곽은 선택 항목(기본 끔). 35 PASS / 0 FAIL, 사용자 검수 대기, 실전 통합·커밋 없음. 결과 `unity/Logs/ShibuyaPass4HImpactFrameV1/20261204/run-09-d3/`. Unity 메뉴 `JJK Game/시부야 PASS4H/흑섬 임팩트 프레임 V1 비교`(기본 D3). [D3 절](SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#11-d3-마무리-후보) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · Impact Frame D2
+
+LOCAL_ONLY. V1 사용자 검수(C 선호·D 점무늬 개선·67ms)를 반영한 점무늬 없는 선·명암 후보 D2를 추가했다. 18 PASS / 0 FAIL, 사용자 검수 대기, 실전 통합·커밋 없음. 결과 `unity/Logs/ShibuyaPass4HImpactFrameV1/20261204/run-06-d2/`. [D2 절](SHIBUYA_IMPACT_FRAME_V1_REVIEW.md#10-d2-후속) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · JJK Impact Frame System V1
+
+LOCAL_ONLY. 흑섬 흰 화면을 대체할 캐릭터 공용 흑백 임팩트 프레임과 비교 후보 A~E를 만들었다. 기술 22 PASS / 0 FAIL, 사용자 검수 대기이며 실전 통합·커밋은 하지 않았다. 코드는 `unity/Assets/Scripts/Presentation/ImpactFrame/`과 `unity/Assets/Shibuya/Editor/BlackFlashImpactFrameV1/`, 결과는 `unity/Logs/ShibuyaPass4HImpactFrameV1/20261204/run-01/`. [보고서](SHIBUYA_IMPACT_FRAME_V1_REVIEW.md) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · CLAUDE-V12 최종 프리셋
+
+LOCAL_ONLY. 사용자 선택(E, 150ms, Same, Stagger)을 별도 에셋으로 묶었다. 기술 22 PASS / 0 FAIL, 최종 조합은 사용자 검수 대기이며 실전 통합·커밋은 하지 않았다. 결과는 `unity/Logs/ShibuyaPass4HClaudeV12QA/20261204/final-01/`. [보고서](SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md#11-사용자-검수-결과와-최종-프리셋) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · CLAUDE-V12 즉시 작렬·순간 감속 후보
+
+LOCAL_ONLY 독립 Presentation QA이며 사용자 검수 대기다. Claude 정정 분석과 Codex MOTION_SPEC을 근거로 후보 A~E와 시간·형태 비교 후보를 만들었다. 기술 21 PASS / 0 FAIL. 커밋·스테이징은 하지 않았다. 코드는 `unity/Assets/Shibuya/Editor/BlackFlashClaudeV12/`, 결과는 `unity/Logs/ShibuyaPass4HClaudeV12QA/20261204/`에 있다. [보고서](SHIBUYA_BLACK_FLASH_CLAUDE_V12_IMMEDIATE_IMPACT_REVIEW.md) · [현재 작업](active/CURRENT_TASK.md#현재-상태)
+
+## 2026-12-04 · V12 중심 응집·방출 순서 재분석
+
+LOCAL_ONLY, 분석만 했다. 새 레퍼런스 `blackflash_attack`·`basic_attack`으로 사용자 가설을 판정했고, 다음 후보 P1~P4는 Codex 독립 분석과 비교한 뒤 결정하며 구현하지 않았다. 사용자는 300ms 지연 폭발을 철회하고, 타격 즉시 흑섬 + 약 150~300ms 세상 감속(완전 정지·표시 정지 60ms 제외)으로 방향을 바꿨다. 폭발 뒤 균열망은 수축이 아닌 별도 층으로 정정했다. [보고서](SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md) · [정정](SHIBUYA_BLACK_FLASH_CLAUDE_V12_CENTER_EMISSION_ANALYSIS.md#9-2026-12-04-사용자-정정과-추가-판독)
+
+## 2026-12-04 · CLAUDE-V11 속 빈 느낌 원인 분석
+
+LOCAL_ONLY. 사용자 결정은 미세 주력 유지와 지연 기본 300ms다. 레퍼런스와 V9를 같은 잣대로 재고 원인 분리 후보 A~E를 만들었다. 사용자 검수 대기이며 실제 전투는 REV1이다. [현재 작업](active/CURRENT_TASK.md#현재-상태) · [보고서](SHIBUYA_BLACK_FLASH_CLAUDE_V11_HOLLOW_ANALYSIS.md)
+
+## 2026-12-04 · CLAUDE-V10 지연 폭발 QA
+
+LOCAL_ONLY. 적중 뒤 정적을 두고 폭발시키는 독립 후보 A~F를 만들었다. 사용자 검수 대기이며 실제 전투는 REV1이다. [현재 작업](active/CURRENT_TASK.md#현재-상태) · [보고서](SHIBUYA_BLACK_FLASH_CLAUDE_V10_DELAYED_IMPACT_REVIEW.md)
+
 ## 2026-12-04 · Knowledge System V2
 
 V9 Timing QA는 기술 검증을 통과했고 사용자 시각 검수에서는 불합격했다. 기존 V9 대비 타격감·타이밍 개선을 체감하기 어려웠고, 검붉은 파열 표현에도 아쉬움이 남았다. 다음 작업은 Claude Code에서 `/jjk-vfx-craft`로 독립 재분석 및 구현을 진행하는 것이다. [현재 작업](active/CURRENT_TASK.md#현재-상태) · [직접 검수 원문](SHIBUYA_BLACK_FLASH_V9_TIMING_REVIEW.md#2026-12-04-사용자-직접-검수)

@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63c628022e3be33408a61036e7f1d39f, type: 3}
+  m_Name: BlackFlashBurst3D QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashBurst3DProfile
+  model: {fileID: 919132149155446097, guid: 7b70c0f5b8af0984ab3366dc384625bd, type: 3}
+  shader: {fileID: 4800000, guid: 290998d20ca6fa6489e8117c182f6541, type: 3}
+  startTime: 0
+  peakTime: 0.055
+  tearStart: 0.045
+  breakupStart: 0.16
+  endTime: 0.34
+  birth:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.22
+      value: 0.57
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.65
+      value: 0.94
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  tear:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  breakup:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.35
+      value: 0.15
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.7
+      value: 0.65
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  crackWidth: 0.075
+  erosionFrequency: 15
+  blackColor: {r: 0.002, g: 0.001, b: 0.003, a: 1}
+  testRed: {r: 3, g: 0.01, b: 0.005, a: 1}
+  background: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  cameraDistance: 8
+  fieldOfView: 40
+  loopGap: 0.28
+  pieces:
+  - separation: {x: -0.35, y: 0.07, z: -0.3}
+    rotation: {x: 5, y: -10, z: -12}
+    birthDelay: 0
+  - separation: {x: 0.5, y: 0.44, z: 0.35}
+    rotation: {x: -15, y: 10, z: 5}
+    birthDelay: 0
+  - separation: {x: 0.15, y: -0.55, z: 0.26}
+    rotation: {x: 20, y: -10, z: 15}
+    birthDelay: 0
+  - separation: {x: 0.24, y: 0.12, z: 0.65}
+    rotation: {x: -12, y: 22, z: -4}
+    birthDelay: 0
+  - separation: {x: -0.12, y: 0.18, z: -0.7}
+    rotation: {x: 18, y: -25, z: 10}
+    birthDelay: 0
+  - separation: {x: -0.6, y: 0.45, z: 0.3}
+    rotation: {x: 40, y: 25, z: -50}
+    birthDelay: 0.004
+  - separation: {x: 0.65, y: -0.12, z: -0.3}
+    rotation: {x: -30, y: 65, z: 15}
+    birthDelay: 0.008
+  - separation: {x: -0.4, y: -0.65, z: 0.35}
+    rotation: {x: 35, y: -45, z: 20}
+    birthDelay: 0.006

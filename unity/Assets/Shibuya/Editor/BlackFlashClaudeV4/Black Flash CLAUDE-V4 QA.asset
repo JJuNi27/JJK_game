@@ -1,0 +1,360 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b45a238a33a4bc44196a0fdf0f84d30a, type: 3}
+  m_Name: Black Flash CLAUDE-V4 QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashClaudeV4Profile
+  featEvolve: 1
+  featPressure: 1
+  featRedHold: 1
+  featPeakDensity: 1
+  featWeb: 1
+  featRadial: 1
+  featCamera: 1
+  maskShader: {fileID: 4800000, guid: d5a420d1aba6c374193b09f8873c336d, type: 3}
+  emitShader: {fileID: 4800000, guid: fb4e1b4ae40b3ab44980f8d2cc97b6f6, type: 3}
+  compositeShader: {fileID: 4800000, guid: 9df6266ea55ddba4b9867e6332308700, type: 3}
+  size: 1
+  timeScale: 1
+  poseStep: 0.033333335
+  seed: 2911
+  strikeDirection: {x: 1, y: 0, z: 0}
+  playback: 1
+  l0:
+    start: 0
+    lifetime: 0.3
+    strength: 1
+    size: 1
+  impactFrame: 0
+  negativeEnd: 0.067
+  negativeStrength: 1
+  pinchEnd: 0.03
+  pinchStrength: 0.05
+  gradeStart: 0.045
+  gradeHoldEnd: 0.27
+  gradeEnd: 0.45
+  gradeStrength: 1
+  gradeRadius: 0.75
+  gradeEdge: 0.85
+  gradeContrast: 2.05
+  radialBlurEnd: 0.36
+  radialBlur: 0.24
+  lowIntensity: 0.35
+  l1:
+    start: 0
+    lifetime: 0.13
+    strength: 1
+    size: 1
+  contactColor: {r: 4, g: 3.7, b: 3.9, a: 1}
+  contactSize: 0.42
+  popRadius: 2.6
+  popStrength: 0.9
+  contactSpikes: 6
+  l2:
+    start: 0
+    lifetime: 0.6
+    strength: 1
+    size: 1
+  tears:
+  - label: "\uC8FC \uD30C\uC5F4 A (\uC88C\uC0C1 \u2192 \uC6B0\uD558)"
+    enabled: 1
+    major: 1
+    reignite: 1
+    seed: 11
+    ignite: 0
+    azimuth: 214
+    elevation: 44
+    length: 10.5
+    width: 0.95
+    shortSideRatio: 0.35
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.52
+    spin: 18
+    branches: 2
+    lifeScale: 1
+  - label: "\uC8FC \uD30C\uC5F4 B (\uC6B0\uC0C1 \u2192 \uC88C\uD558)"
+    enabled: 1
+    major: 1
+    reignite: 1
+    seed: 23
+    ignite: 0.018
+    azimuth: 46
+    elevation: 38
+    length: 9.5
+    width: 0.82
+    shortSideRatio: 0.35
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1.15
+    openAt: 0.62
+    spin: -16
+    branches: 2
+    lifeScale: 1
+  - label: "\uC8FC \uD30C\uC5F4 C (\uB0AE\uC740 \uAC00\uB85C)"
+    enabled: 1
+    major: 1
+    reignite: 0
+    seed: 41
+    ignite: 0.05
+    azimuth: 148
+    elevation: -19
+    length: 9
+    width: 0.74
+    shortSideRatio: 0.35
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.13
+    opening: 1
+    openAt: 0.45
+    spin: 10
+    branches: 2
+    lifeScale: 1.1
+  - label: "\uBCF4\uC870 1"
+    enabled: 1
+    major: 0
+    reignite: 0
+    seed: 59
+    ignite: 0.012
+    azimuth: 95
+    elevation: 68
+    length: 5.4
+    width: 0.26
+    shortSideRatio: 0.08
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.55
+    spin: -22
+    branches: 1
+    lifeScale: 1
+  - label: "\uBCF4\uC870 2"
+    enabled: 1
+    major: 0
+    reignite: 0
+    seed: 67
+    ignite: 0.03
+    azimuth: 230
+    elevation: -34
+    length: 4.8
+    width: 0.24
+    shortSideRatio: 0.06
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.55
+    spin: 26
+    branches: 1
+    lifeScale: 0.85
+  - label: "\uBCF4\uC870 3"
+    enabled: 1
+    major: 0
+    reignite: 0
+    seed: 73
+    ignite: 0.045
+    azimuth: 320
+    elevation: 52
+    length: 4.4
+    width: 0.22
+    shortSideRatio: 0.05
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.55
+    spin: 20
+    branches: 1
+    lifeScale: 1
+  - label: "\uBCF4\uC870 4"
+    enabled: 1
+    major: 0
+    reignite: 0
+    seed: 83
+    ignite: 0.065
+    azimuth: 130
+    elevation: -12
+    length: 4.6
+    width: 0.2
+    shortSideRatio: 0.07
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.55
+    spin: -18
+    branches: 1
+    lifeScale: 1.15
+  - label: "\uBCF4\uC870 5"
+    enabled: 1
+    major: 0
+    reignite: 0
+    seed: 97
+    ignite: 0.02
+    azimuth: 355
+    elevation: -24
+    length: 5
+    width: 0.24
+    shortSideRatio: 0.06
+    center: {x: 0, y: 0, z: 0}
+    bend: 0.09
+    opening: 1
+    openAt: 0.55
+    spin: -24
+    branches: 1
+    lifeScale: 0.9
+  stageStretch: 0.035
+  stageTear: 0.085
+  stageSplit: 0.14
+  stageBranch: 0.2
+  stageCollapse: 0.29
+  stageEnd: 0.46
+  strokeLengthScale: 1
+  strokeWidthScale: 1
+  tearGapScale: 1
+  branchLengthScale: 1
+  blackColor: {r: 0.012, g: 0.004, b: 0.006, a: 1}
+  l3:
+    start: 0
+    lifetime: 0.62
+    strength: 1
+    size: 1
+  rimColor: {r: 2.4, g: 0.16, b: 0.14, a: 1}
+  rimWidth: 2.1
+  glowColor: {r: 1.6, g: 0.05, b: 0.07, a: 1}
+  glowTight: 1.1
+  glowWide: 1.4
+  glowTightRadius: 5
+  glowWideRadius: 26
+  fieldColor: {r: 1.5, g: 0.08, b: 0.07, a: 1}
+  fieldHotColor: {r: 2, g: 0.28, b: 0.22, a: 1}
+  fieldStrength: 0.8
+  fieldRadius: 3.6
+  fieldStreaks: 0.55
+  fieldEnd: 0.36
+  l4:
+    start: 0.015
+    lifetime: 0.3
+    strength: 1
+    size: 1
+  pctStrength: 1
+  pctSize: 1.35
+  shockStrength: 0.028
+  shockRadius: 7
+  shockWidth: 0.9
+  streakStrength: 0.55
+  streakCount: 46
+  streakInner: 1.2
+  streakOuter: 9
+  streakColor: {r: 1.4, g: 1.35, b: 1.4, a: 1}
+  releaseStart: 0.2
+  releaseLife: 0.24
+  releaseStrength: 0.8
+  directionalBias: 1.2
+  convergeEnd: 0.07
+  convergeStrength: 1
+  coneCount: 6
+  coneStart: 0.04
+  coneLife: 0.24
+  coneLength: 6.5
+  coneWidth: 0.95
+  coneStrength: 0.8
+  shearStrength: 0.6
+  l5:
+    start: 0.02
+    lifetime: 0.9
+    strength: 1
+    size: 1
+  chipCount: 36
+  chipSizeMin: 0.07
+  chipSizeMax: 0.24
+  chipClingRadius: 0.9
+  ejectStart: 0.15
+  ejectSpread: 0.12
+  ejectSpeedMin: 7
+  ejectSpeedMax: 17
+  ejectDrag: 3.5
+  chipLife: 0.5
+  chipGravity: 5
+  speckCount: 26
+  speckSizeMin: 0.05
+  speckSizeMax: 0.15
+  speckSpawnStart: 0.14
+  speckSpawnEnd: 0.4
+  speckRadiusMin: 1
+  speckRadiusMax: 4.6
+  speckLife: 0.45
+  speckDrift: 0.9
+  peakSpeckCount: 34
+  peakSpeckStart: 0.067
+  peakSpeckEnd: 0.2
+  peakSpeckLife: 0.22
+  peakSpeckRadiusMin: 1.2
+  peakSpeckRadiusMax: 6.5
+  smokeCount: 9
+  smokeStart: 0.1
+  smokeLife: 0.75
+  smokeSizeStart: 0.7
+  smokeSizeEnd: 2.6
+  smokeOpacity: 0.5
+  smokeTravel: 1.6
+  smokeColor: {r: 0.2, g: 0.17, b: 0.17, a: 1}
+  smokeGlow: {r: 0.6, g: 0.04, b: 0.04, a: 1}
+  l6:
+    start: 0.06
+    lifetime: 0.84
+    strength: 1
+    size: 1
+  webStart: 0.067
+  webEnd: 0.27
+  webLengthMin: 2.5
+  webLengthMax: 7.5
+  webWidth: 0.05
+  webCount: 14
+  webColor: {r: 3.6, g: 0.2, b: 0.16, a: 1}
+  boltStart: 0.1
+  boltCount: 6
+  boltSpread: 0.14
+  boltLengthMin: 5
+  boltLengthMax: 9.5
+  boltTravel: 0.075
+  boltLife: 0.26
+  boltWidth: 0.085
+  crawlCount: 9
+  crawlStart: 0.4
+  crawlEnd: 0.88
+  crawlLife: 0.1
+  crawlLength: 1.6
+  boltColor: {r: 3.2, g: 0.22, b: 0.18, a: 1}
+  l7:
+    start: 0
+    lifetime: 0.58
+    strength: 1
+    size: 1
+  nestRadius: 1.1
+  nestEnd: 0.34
+  nestFade: 0.08
+  nestCount: 13
+  nestBlackRatio: 0.42
+  nestWidth: 0.075
+  nestSegment: 0.26
+  nestHotColor: {r: 3.2, g: 0.3, b: 0.24, a: 1}
+  reigniteAt: 0.42
+  reigniteEnd: 0.6
+  peakNestBonus: 3
+  cameraFeedback: 1
+  shakeAmplitude: 0.011
+  shakeFrequency: 30
+  shakeEnd: 0.22
+  zoomPunch: 0.06
+  zoomEnd: 0.26
+  reigniteCount: 11
+  orbCount: 3
+  orbRadiusMin: 0.17
+  orbRadiusMax: 0.3
+  orbEnd: 0.34

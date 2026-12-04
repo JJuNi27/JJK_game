@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d99f579d9585df34191092e08ed1803b, type: 3}
+  m_Name: BlackFlash Paired Polish QA
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashPairedPolishProfile
+  source: {fileID: 11400000, guid: bd7fe6de42c3fef41b02eaf1751a625d, type: 2}
+  model: {fileID: 919132149155446097, guid: baca5226ee940c14aa908c987f22d931, type: 3}
+  surfaceShader: {fileID: 4800000, guid: b99c4849aaffbd14893f0a5f6a4b4973, type: 3}
+  unionShader: {fileID: 4800000, guid: e80bd0efcf567654ea196538b4c8251f, type: 3}
+  cameraDistance: 11.5
+  length: 1
+  width: 1
+  rootThickness: 1
+  depth: 1
+  tipSplit: 1
+  rimWidth: 2.7
+  rimBrightness: 1.35
+  widthIrregularity: 0.45
+  brightnessIrregularity: 0.45
+  unionTolerance: 0
+  unified: 1
+  birthSpeed: 1.45
+  expansion: 1.12
+  tearAdvance: 0.018
+  separation: 1
+  erosionSpeed: 1.25
+  endStagger: 0.003

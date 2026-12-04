@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24b593e8d21f4e7468a7ea7df5a53fd0, type: 3}
+  m_Name: "\uD751\uC12C CLAUDE-V8 QA"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::JJKGame.Shibuya.EditorTools.BlackFlashClaudeV8Profile
+  featScreen: 1
+  featPressure: 1
+  featSpatter: 1
+  seed: 147
+  scale: 1
+  strike: {x: 1, y: 0, z: 0}
+  radius: 2.45
+  sweep: 1.12
+  width: 1.12
+  localCount: 21
+  timing: 1
+  ink: {r: 0.023, g: 0.006, b: 0.014, a: 1}
+  rim: {r: 0.79, g: 0.004, b: 0.024, a: 1}
+  rimWidth: 2.25
+  halo: {r: 1.15, g: 0.008, b: 0.043, a: 1}
+  haloStrength: 0.67
+  contact: 0.9
+  pressure: 0.48
+  screen: 0.72
+  wake: 0.61
+  whiteCore: 0
+  whiteStrength: 1.05
+  bodyScale: 1.22
+  bodyReach: 1.12
+  residueLife: 1.3
+  redWorld: 0.9
+  redRadius: 0.85
+  redEdge: 0.95
+  redContrast: 3
+  redStart: 0.036
+  redPeak: 0.062
+  redHold: 0.19
+  redEnd: 0.3
+  radialBlur: 0.17
+  impactContact: 1.6
+  contactSize: 0.5
+  contactSpikes: 0
+  contactLife: 0.16
+  fieldStrength: 0.55
+  fieldRadius: 2.7
+  fieldStreaks: 0.35
+  glowWide: 0.55
+  cameraPunch: 0.07
+  airStrength: 1.3
+  airSize: 1.25
+  arcStrength: 1.1
+  arcCount: 4
+  arcReach: 1
+  arcColor: {r: 1.45, g: 1.36, b: 1.4, a: 1}
+  streakStrength: 0.25
+  streakCount: 72
+  streakReach: 7
+  streakBias: 1.1
+  streakStart: 0.045
+  streakEnd: 0.2
+  streakColor: {r: 1.3, g: 1.22, b: 1.26, a: 1}
+  blastStrength: 0.3
+  blastRadius: 3.2
+  blastWidth: 0.4
+  blastStart: 0.18
+  blastEnd: 0.3
+  shock: 0.055
+  shockReach: 7
+  dropCount: 64
+  dropSpawnStart: 0.055
+  dropSpawnEnd: 0.21
+  dropLifeMin: 0.26
+  dropLifeMax: 0.62
+  dropSpeedMin: 2.5
+  dropSpeedMax: 9
+  dropSizeMin: 0.045
+  dropSizeMax: 0.2
+  dropDrag: 4.2
+  dropGravity: 3.2
+  dropStretch: 0.55
+  massCount: 6
+  massStart: 0.05
+  massEnd: 0.5
+  massSizeStart: 0.6
+  massSizeEnd: 2.2
+  massOpacity: 0.9
+  massOcclude: 0.85
