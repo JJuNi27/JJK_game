@@ -11,7 +11,8 @@
 
 | 페이지 | 역할 |
 | --- | --- |
-| [프로젝트 방향](project-overview.md) · [공통 전투](combat-overview.md) | 현재 MVP, 장기 목표, 데이터와 전투 이벤트의 소유권 |
+| [프로젝트 방향](project-overview.md) · [공통 전투](combat-overview.md) | 현재 MVP, 장기 목표, 참고 대상, 데이터와 전투 이벤트의 소유권 |
+| [개발 로드맵](development-roadmap.md) | 장기 계획 12개 주제의 승인·남음·보류·미확정과 원본 ID |
 | [흑섬 현황](vfx/black-flash.md) · [흑섬 연구 이력](vfx/black-flash-history.md) · [비주얼 방향](vfx/visual-direction.md) | REV1, 보호된 R&D, 실패와 후보 계보, 표현 의도 |
 | [전투 VFX 제작 절차](vfx/craft-workflow.md) | 공용 Skill의 Motion Spec, 기술 선택, GPU 비교 |
 | [결정 인덱스](decisions/index.md) · [외부 VFX 기술](research/external-vfx-technology.md) | 승인 범위의 원본과 NovaShader 등 외부 연구의 도입 상태 |

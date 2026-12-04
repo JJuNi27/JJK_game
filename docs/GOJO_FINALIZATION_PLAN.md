@@ -1,5 +1,7 @@
 # Gojo Finalization Plan
 
+> **2026-12-05 안내:** 시부야 공통 전투 전환 전의 장기 구상이다. ‘Purple 다음’ 순서와 옛 키 배치는 현재 우선순위가 아니다. [개발 로드맵](wiki/development-roadmap.md) · [Wiki 인덱스](wiki/index.md)
+
 Status: **FUTURE PLAN / NOT IMPLEMENTED**
 
 이 문서는 현재 Hollow Purple 작업 이후 Gojo를 첫 production-quality 캐릭터로 완성하기 위한 큰 방향을 보존한다. 현재 Purple 후보를 USER VERIFIED로 승격하거나 바로 각성 구현을 시작한다는 뜻이 아니다.

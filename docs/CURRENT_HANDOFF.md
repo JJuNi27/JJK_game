@@ -2,6 +2,10 @@
 
 현재 재개 지점과 다음 후보는 [CURRENT_TASK의 현재 상태](active/CURRENT_TASK.md#현재-상태)에서 관리한다. [Wiki 인덱스](wiki/index.md)에서 관련 주제와 원본을 찾는다. 아래 섹션의 날짜·검증·다음 단계는 각 체크포인트 당시의 기록이다.
 
+## 2026-12-05 · Knowledge System 최종 누락 감사
+
+문서만 보완했다. 고죠 우선 전략 등 옛 방향에 SUPERSEDED·HISTORICAL 표시, [개발 로드맵](wiki/development-roadmap.md)과 참고 대상 표 추가, 도구 도입 상태와 Graphify 지도의 누락 범위 기록, 복원 평가 V3 추가. 게임 코드·에셋·승인값은 그대로이고 Unity를 실행하지 않았다. 사용자가 저장·commit·push를 승인했다(SHA는 Git 이력). 흑섬 이후 순서는 새 ChatGPT에서 논의한다. 독립 새 세션 시험은 `PENDING`이다. [변경 이력](wiki/log.md)
+
 ## 2026-12-05 · 흑섬 최종 Git 체크포인트와 새 세션 준비
 
 사용자 승인으로 코드·에셋, 자체 제작 FBX, 문서, FBX 생성 스크립트 9개를 manifest 기준으로 저장한다(SHA는 Git 이력). 승인 범위는 흑섬 외형·QA 연출이며 실제 전투는 REV1이다. 미완료는 실전 통합, 전용 SFX, GPU 최적화, 런타임 검증, 광과민 검토다. 깨끗한 사본의 컴파일·렌더와 Unity 재검증은 하지 않았다. [체크포인트](handoffs/JJK_BLACK_FLASH_FINAL_CHECKPOINT.md) · [현재 작업](active/CURRENT_TASK.md#현재-상태)

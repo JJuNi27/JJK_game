@@ -1,5 +1,7 @@
 # JJK Game 프로젝트 인수인계서
 
+> **HISTORICAL · 2026-08-24 `master` 시기 인계.** 아래의 읽기 순서·브랜치·경로·작업 방식은 현재 지침이 아니다. 현재는 [Wiki 인덱스](wiki/index.md)와 [현재 작업](active/CURRENT_TASK.md#현재-상태)을 따른다.
+
 작성 기준일: 2026-08-24
 
 > 새 ChatGPT 대화에서는 이 문서와 `docs/PROJECT_DIRECTION.md`, `docs/ROADMAP_SCOPE_REFINEMENT.md`, `docs/DEVELOPMENT_ROADMAP.md`, `docs/CHARACTER_TEAM_SELECT_PLAN.md`, `docs/GATE5A_THIRD_CHARACTER_STRESS_TEST.md`, `docs/GATE5B_FIRST_PRODUCTION_SLICE.md`, 최신 코드를 먼저 읽는다.

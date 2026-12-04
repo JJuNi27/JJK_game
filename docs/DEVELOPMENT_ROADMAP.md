@@ -1,5 +1,7 @@
 # 개발 로드맵과 우선순위 판단 기준
 
+> **HISTORICAL · 2026-08 Gate 로드맵.** 현재 진행 순서가 아니다. [개발 로드맵](wiki/development-roadmap.md)과 [현재 작업](active/CURRENT_TASK.md#현재-상태)을 본다. `ROADMAP_SCOPE_REFINEMENT.md`와 `CHARACTER_TEAM_SELECT_PLAN.md`도 같은 시기의 기록이다.
+
 작성 기준일: 2026-08-24
 
 상세 게임 방향은 `docs/PROJECT_DIRECTION.md`를 기준으로 한다.

@@ -1,5 +1,7 @@
 # JJK Game
 
+> **2026-12-05 안내:** 아래 소개·우선순위·조작은 2026-07 Python·초기 Unity 시기의 기록이다(`unity/README.md` 포함). `docs/HANDOFF.md`를 먼저 읽으라는 아래 안내도 대체됐다. 현재 방향과 작업은 [새 채팅 시작](docs/NEW_CHAT_BOOTSTRAP.md) · [Wiki 인덱스](docs/wiki/index.md) · [현재 작업](docs/active/CURRENT_TASK.md)을 따른다.
+
 주술회전의 **술식 선언, 장인(손동작), 영역전개와 전투 연출**을 실제 입력 시스템으로 옮기는 개인 프로젝트입니다.
 
 > 새 ChatGPT 대화나 새로운 개발 환경에서 이어서 작업할 때는 [`docs/HANDOFF.md`](docs/HANDOFF.md)를 먼저 읽어주세요.  

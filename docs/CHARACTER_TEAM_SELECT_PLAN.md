@@ -1,5 +1,7 @@
 # Character / Team Select Front-End Plan
 
+> **HISTORICAL · 2026-08 계획.** 팀 편성·교대 흐름은 현재 합의가 아니다(팀전·태그 보류). [개발 로드맵](wiki/development-roadmap.md#11-캐릭터-선택과-멀티플레이) · [Wiki 인덱스](wiki/index.md)
+
 작성 기준일: 2026-08-23
 
 ## 결론

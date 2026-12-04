@@ -13,6 +13,7 @@
   5. 광과민 안전성 검토 (연속 세기 1.0)
   6. 연결 윤곽 패스의 흑섬 버퍼 형식 의존 분리 (다른 술식에 쓸 때)
 - **Git 체크포인트:** 2026-12-05 사용자가 저장·commit·push를 승인했다. 이 문서를 포함한 커밋이며 SHA는 Git 이력에서 확인한다. 아래 이력과 보고서의 LOCAL_ONLY·미커밋 표기는 당시 기록이다. 계속 로컬에만 있는 것은 QA 영상·로그(`unity/Logs/`), `_local_refs/`, `LocalModels`, `.blend` 원본, 과거 비교·조사 도구다. [저장 범위·제외 자료](../handoffs/JJK_BLACK_FLASH_FINAL_CHECKPOINT.md)
+- **2026-12-05 Knowledge System 최종 감사:** 문서만 보완했다(게임 코드·에셋 변경과 Unity 실행 없음). 옛 방향 문서의 표시, 참고 대상 표, [개발 로드맵](../wiki/development-roadmap.md), 도구 상태, Graphify 대조, 복원 평가 V3. 사용자가 결과를 수용하고 저장·commit·push를 승인했다(이 문장을 포함한 커밋). **흑섬 이후 개발 순서는 새 ChatGPT에서 논의한다.** [사용자 결정](../wiki/development-roadmap.md#2026-12-05-사용자-결정). 이 감사로 Knowledge System 정비를 마쳤고, 독립 새 세션 복원 시험은 하지 않았다.
 - **별도 미해결:** `unity/ProjectSettings/ProjectSettings.asset`의 `organizationId` 값이 공개 저장소에 노출되는 것이 적절한지 검토한다. 이전 커밋부터 추적 중이며 이번에 변경하지 않았다.
 - **작업 위치와 이유:** 브랜치 `feat/shibuya-combat-mvp`. 시부야 1:1 공통 전투 MVP에서 흑섬 외형 연구를 마치고 저장·인계했다. 새 개발 작업은 시작하지 않았다.
 - **다음 후보(미정, 사용자 선택):** 승인 흑섬의 실제 전투 통합 설계, 전용 SFX, 전투 쪽 과제(AI 개선, 특수 방어·술식 중화 설계, Zone 연출). 새 흑섬 외형 연구는 사용자가 요청할 때만 한다.

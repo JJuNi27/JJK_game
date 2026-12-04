@@ -1,5 +1,7 @@
 # Roadmap Scope Refinement — Prototype Proof → First Production Slice
 
+> **HISTORICAL · 2026-08 Gate 계획.** 아래 순서와 ‘실행 기준’ 표시는 현재 지침이 아니다. [개발 로드맵](wiki/development-roadmap.md) · [Wiki 인덱스](wiki/index.md)
+
 작성 기준일: 2026-08-23
 
 ## 목적

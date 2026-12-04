@@ -13,6 +13,8 @@
 
 한국어로 자연스럽게 대화한다. 전문 용어는 쉬운 뜻과 적용 예시를 함께 설명한다. 사용자 아이디어에 이견이 있으면 이유와 대안을 제시하고, 큰 방향은 합의한다. 직접 관찰과 추론을 구분하며 답변 형식은 작업에 맞춘다. 기존 구현도 새 근거가 있으면 검토한다. [장기 협업 기록](../../handoffs/JJK_CHAT_HANDOFF_2026-11-02.md) · [프로젝트 철학](../project-overview.md) · [세션 연속성](session-continuity.md)
 
+**구현 지시문 형식** (2026-12-05 사용자 확정) — Codex와 Claude에 보낼 구현 지시문은 복사해 붙일 수 있는 코드블록 하나로 제공한다. 추천 모델과 추론 수준은 블록 밖에 적는다. 과거의 구체적인 모델 이름은 [11-02 §5](../../handoffs/JJK_CHAT_HANDOFF_2026-11-02.md#5-codex-지시문모델-추천-규칙-매번-잊지-말-것)의 당시 기록이다.
+
 ## Unity 작업과 PC 사용
 
 2026-11-28 사용자 지침. 작업 중 사용자가 PC를 사용할 수 있도록 PowerShell·CLI → Unity Batch Mode → 기존 Editor API·자동화 스크립트 → 기존 QA·렌더링 캡처 도구 → 저장된 로그·이미지·영상 순으로 활용한다. 이 경로로 해결할 수 없을 때 해당 UI 작업을 설명하고, 명시적 사전 승인 후에만 Computer Use로 마우스·키보드를 제어한다.
@@ -27,14 +29,26 @@ Unity 실행 시 불필요한 포커스 전환을 피하고, VFX 캡처에는 �
 
 2026-12-02 KST · 사용자 요청. 목표는 품질을 유지하면서 반복 탐색과 과잉 구현을 줄이는 것이다. 절약률은 측정하지 않았다.
 
-| 항목 | 상태 | 내용 |
+2026-12-05 점검. 구분: **설치** 이 PC에 실행 환경이 있음 · **원리만 적용** 패키지·Skill 없이 방식만 사용 · **미도입** · **시험 후보** · **활용 성공** 실제 작업에서 작동을 확인(효과 크기와 별개). 미설치 판단은 프로젝트·사용자 Skill 폴더, 플러그인 폴더, `unity/Packages/manifest.json` 확인 범위다.
+
+| 항목 | 구분 | 내용 |
 | --- | --- | --- |
-| 구현 크기 원칙 | 설정 완료 | [AGENTS](../../../AGENTS.md#구현-크기-원칙). [Ponytail](https://github.com/DietrichGebert/ponytail)(MIT, © 2026 DietrichGebert)의 [Skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md)에서 선별. 플러그인·Skill 미설치. 제작자 벤치마크(출력 토큰 55% 수준 등)는 제작자 측정이며 우리 환경의 절감률이 아니다 |
+| 구현 크기 원칙(Ponytail) | 원리만 적용 | [AGENTS](../../../AGENTS.md#구현-크기-원칙). [Ponytail](https://github.com/DietrichGebert/ponytail)(MIT, © 2026 DietrichGebert)의 [Skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md)에서 선별. 플러그인·Skill 미설치. 제작자 벤치마크(출력 토큰 55% 수준 등)는 제작자 측정이며 우리 환경의 절감률이 아니다 |
 | `CLAUDE.md` | 설정 완료 | `@AGENTS.md`를 불러오고 Claude 전용 사항만 둔다. 새 세션의 `/context`(Memory files)·`/memory`에서 두 파일이 보이는지 확인한다. [공식 메모리 문서](https://code.claude.com/docs/en/memory) |
-| `jjk-explorer` | 설정 완료 | [.claude/agents/jjk-explorer.md](../../../.claude/agents/jjk-explorer.md). Haiku, `Read·Glob·Grep`만, `omitClaudeMd`로 긴 지침을 싣지 않는다. 기본 Explore와 전역 설정은 바꾸지 않았다. [공식 서브에이전트 문서](https://code.claude.com/docs/en/sub-agents) |
-| Advisor | 실제 작업에서 작동 확인 | 아래 [모델 분담 실험](#모델-분담-실험-2026-12-04). 사용량 절감은 미확정 |
-| Graphify | 기존 환경 유지 · 지도 오래됨 | 2026-12-03 대조에서 기존 154개 가운데 원본 2개가 바뀌고, 현 비교 범위 68개가 미수록이었다. Codex와 Claude 모두 [코드 지도 조회·갱신 절차](session-continuity.md#graphify-코드-지도)를 따른다. |
-| OmniRoute | 도입하지 않음 | 사용자 결정 |
+| `jjk-explorer` | 설치(프로젝트 설정) · 활용 성공 | [.claude/agents/jjk-explorer.md](../../../.claude/agents/jjk-explorer.md). Haiku, `Read·Glob·Grep`만, `omitClaudeMd`. 실제 사용 1회(D2). 절약 효과 미확정. [공식 서브에이전트 문서](https://code.claude.com/docs/en/sub-agents) |
+| Opus Advisor | 활용 성공 | 아래 [모델 분담 실험](#모델-분담-실험-2026-12-04). 사용량 절감은 미확정 |
+| Graphify | 설치(격리 환경, 프로젝트 연동 없음) · 표본 시험 | 코드 지도가 오래됐다. [상태와 갱신 범위](session-continuity.md#graphify-코드-지도) |
+| OmniRoute | 미도입 | 사용자 결정 |
+| Reanimate | 원리만 적용 | Timing의 사건별 Motion Spec |
+| Scenario Unity VFX | 원리만 적용 · 일부 시험 후보 | 연속·중첩·종료 검사. overdraw·CPU/GPU 측정은 후보 |
+| Unity Reference VFX | 원리만 적용 · 일부 시험 후보 | 외형·샘플 고정 검수. 라이선스 미확인, 코드 반입 없음 |
+| RNG-VFX | 원리만 적용 | 고정 시드·개별 경로·짧은 점화 |
+| NovaShader | 미도입 · 시험 후보 | 미설치·미승인. 일부 원리만 자체 셰이더로 구현 |
+| Unity Expert Skills | 미도입 | Scenario 항목에 링크만 있고 별도 검토 기록은 없다 |
+
+외부 VFX 자료의 확인 범위와 한계는 [외부 VFX 기술](../research/external-vfx-technology.md)에 있다. 이들의 시각 품질·제작 시간 기여는 비교 실험이 없어 미검증이다.
+
+**프로젝트 Skill** — `jjk-vfx-craft`, `jjk-session-resume`, `jjk-session-handoff`, `jjk-wiki-ingest`, `jjk-wiki-lint`. Codex는 `.agents/skills/`, Claude는 `.claude/skills/`의 10개 파일이다. 네 개는 Claude 쪽이 공용 절차를 가리키는 진입점이고, `jjk-vfx-craft`는 두 파일의 내용이 같은 사본이라 한쪽만 고치면 어긋난다.
 
 ### Advisor 사용 방법
 

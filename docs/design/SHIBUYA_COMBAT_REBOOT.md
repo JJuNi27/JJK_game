@@ -1,5 +1,7 @@
 # 주술사 되어보기 — 시부야 전투 프로토타입 기획서
 
+> **2026-12-05 안내:** 전환 방향(§0·§1)은 현재 기준이다. 아래 ‘상태: 신규 MVP 구현 전’ 줄, §4의 Q/E/R 3술식·Z 각성 키, §13의 Git 상태는 작성 당시 기록이다. 현재 상태는 [현재 작업](../active/CURRENT_TASK.md#현재-상태), 표준 입력 명칭은 [행동 표준](COMBAT_ACTION_VOCABULARY.md), 주제별 진행은 [개발 로드맵](../wiki/development-roadmap.md)을 본다.
+
 > 2026-10-31 최신 승인: PASS4G 핵심 기능은 MVP 수준 USER VERIFIED 체크포인트로 저장한다. 정확한 승인/미승인 범위는 `../locked/USER_VERIFIED_SETTINGS.md`, `../SHIBUYA_PASS4G_CHECKPOINT.md`를 따른다. 아래 구현 보충과 v1.1은 각각 당시의 기록이며 모든 확률/경계/최종 VFX·밸런스 승인을 뜻하지 않는다.
 
 ## 2026-10-31 구현 보충 — PASS4G.0~4G.2

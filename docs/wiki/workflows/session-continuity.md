@@ -79,7 +79,11 @@ Git 스냅샷을 표지에 두고, 기본 읽기는 **목표·철학·개발 흐
 
 2026-12-03 목록·SHA-256 대조에서 corpus 복사본 154개는 모두 매니페스트와 일치했다. 실제 원본에는 누락 0, 변경 2개(`BlackFlashCohesionPreview.cs`, `BlackFlashCohesionWindow.cs`)가 있었다. 기존 154개에 현 Shibuya 런타임·`Editor/BlackFlash*`·`Editor/ShibuyaPass4G*`·`Editor/ShibuyaPass4H*` C#을 합친 범위는 222개로, 68개가 지도에 없다. Shibuya 전체 288개 중 137개가 미수록이며 그중 일부는 의도된 범위 밖이다. CODEX-V7 6개, CLAUDE-V7·V8·V9 각 5개, Timing 8개는 모두 미수록이다. 기존 그래프는 이력으로 유지한다. 새 후보의 복합 호출을 조사해야 할 때 아래 방식으로 갱신한다.
 
-기존 격리 실행 파일은 `_local_refs/graphify-code-map-v1/venv/Scripts/graphify.exe`다. 복사본 폴더에서 그 실행 파일로 `query "ResolveHits CommitGradedDamage" --depth 1`처럼 조회한다. 브라우저에는 검증 폴더의 `corpus/graphify-out/graph-offline.html`을 연다.
+2026-12-05 대조(HEAD `81ea1e1`, `unity/Assets`는 커밋과 같음). 매니페스트 154개의 corpus 복사본은 모두 일치하고 원본 누락 0, 변경은 위의 2개다. 같은 범위의 미수록은 90개다. 12-03의 68개에 CLAUDE-V10 5개, V11 4개, V12 6개, `BlackFlashImpactFrameV1` 7개가 더해졌다. 범위 규칙 밖인 `Scripts/Presentation/ImpactFrame/` 2개와 `Editor/ImpactFrameProfileInspector.cs`도 미수록이라 V12·Impact Frame 관련 호출은 이 지도로 조사할 수 없다.
+
+갱신이 필요해지면 v1을 보존하고 Git 제외 경로의 새 corpus(예: `_local_refs/graphify-code-map-v2/`)에 기존 154개, 범위 안 미수록 90개, 범위 밖 3개를 합친 247개(작업 파일 2,982,382바이트)를 복사한다. 매니페스트에는 규칙 이름과 맞지 않는 `ShibuyaBlackFlash*` 루트 파일도 있으므로 기존 목록을 유지한 채 추가한다. 2026-12-05에는 새 지도를 만들지 않았다. 같은 날 사용자는 실제 코드 관계 분석이 필요한 시점에 갱신하기로 정했다.
+
+기존 격리 실행 파일은 `_local_refs/graphify-code-map-v1/venv/Scripts/graphify.exe`(0.9.121)다. 복사본 폴더에서 그 실행 파일로 `query "ResolveHits CommitGradedDamage" --depth 1`처럼 조회한다. 브라우저에는 검증 폴더의 `corpus/graphify-out/graph-offline.html`을 연다.
 
 1. 원본과 `corpus-manifest.json`의 파일 목록·SHA-256을 비교한다. 기존 대상 파일의 변경뿐 아니라 같은 범위의 추가·삭제도 확인한다. Git SHA가 같아도 미커밋 파일은 달라질 수 있다. Graphify의 `check-update`는 게임 원본과 복사본을 대조하지 않는다.
 2. 오래된 경우 Git 제외 경로의 새 corpus에 필요한 자체 제작 C#만 복사한다. 이전 검증과 같은 범위는 Shibuya 런타임, 흑섬 및 PASS4G–4H Editor·테스트, Core의 Health·DamageContext·CharacterStatsProfile이다. 원본 상대 경로를 유지하고 복사 해시를 확인한다. 새 복사본을 사용하면 삭제된 원본의 잔류를 피할 수 있다. 기존 그래프·QA는 보존한다.
